@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2610/28/news060.html",
-    "sent_at": "2026-10-28T22:31:05.204817+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2610/28/2000002661/",
-    "sent_at": "2026-10-28T22:31:05.204817+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2610/28/news032.html",
-    "sent_at": "2026-10-28T22:31:05.204817+00:00"
-  },
-  {
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-    "sent_at": "2026-10-28T22:31:05.204817+00:00"
-  },
-  {
-    "url": "https://zenn.dev/sonicmoov/articles/67aaeb49be69ec",
-    "sent_at": "2026-10-28T22:31:05.204817+00:00"
-  },
-  {
-    "url": "https://qiita.com/dev-hasegawa/items/79f612c5a4e6c874eaa9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-10-28T22:31:05.204817+00:00"
-  },
-  {
-    "url": "https://qiita.com/suwa_nobu/items/e6b2737d3eddb921e40d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-10-28T22:31:05.204817+00:00"
-  },
-  {
-    "url": "https://qiita.com/GpAraki/items/6aa0ff0c287486e82960?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-10-28T22:31:05.204817+00:00"
-  },
-  {
-    "url": "https://zenn.dev/fraim/articles/50908c30561af5",
-    "sent_at": "2026-10-28T22:31:05.204817+00:00"
-  },
-  {
-    "url": "https://qiita.com/inoyu-qiita/items/4fc91ba7f67d6763960e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-10-28T22:31:05.204817+00:00"
-  },
-  {
     "url": "https://news.ycombinator.com/item?id=50291116",
     "sent_at": "2026-10-29T22:30:50.436193+00:00"
   },
@@ -1238,5 +1198,45 @@
   {
     "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003518/",
     "sent_at": "2026-11-27T22:30:54.413312+00:00"
+  },
+  {
+    "url": "https://trost.co/venndetta/",
+    "sent_at": "2026-11-28T22:30:47.986876+00:00"
+  },
+  {
+    "url": "https://scriptor-pro.github.io/luciole-mono/",
+    "sent_at": "2026-11-28T22:30:47.986876+00:00"
+  },
+  {
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "sent_at": "2026-11-28T22:30:47.986876+00:00"
+  },
+  {
+    "url": "https://qiita.com/moritalous/items/acbd691de2c262dbbd08?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-11-28T22:30:47.986876+00:00"
+  },
+  {
+    "url": "https://zenn.dev/hitori_pm/articles/cc955887656339",
+    "sent_at": "2026-11-28T22:30:47.986876+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/mobile/articles/2611/28/news015.html",
+    "sent_at": "2026-11-28T22:30:47.986876+00:00"
+  },
+  {
+    "url": "https://tinysfo.com/",
+    "sent_at": "2026-11-28T22:30:47.986876+00:00"
+  },
+  {
+    "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+    "sent_at": "2026-11-28T22:30:47.986876+00:00"
+  },
+  {
+    "url": "https://github.com/RiccardoSottini/AffrescoUI",
+    "sent_at": "2026-11-28T22:30:47.986876+00:00"
+  },
+  {
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "sent_at": "2026-11-28T22:30:47.986876+00:00"
   }
 ]
