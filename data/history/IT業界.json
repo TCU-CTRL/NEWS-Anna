@@ -1,85 +1,5 @@
 [
   {
-    "url": "https://news.ycombinator.com/item?id=50291116",
-    "sent_at": "2026-10-29T22:30:50.436193+00:00"
-  },
-  {
-    "url": "https://zenn.dev/sre_holdings/articles/d4acb079680a79",
-    "sent_at": "2026-10-29T22:30:50.436193+00:00"
-  },
-  {
-    "url": "https://github.com/lonthq/overtone-captions",
-    "sent_at": "2026-10-29T22:30:50.436193+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/pcuser/articles/2610/29/news076.html",
-    "sent_at": "2026-10-29T22:30:50.436193+00:00"
-  },
-  {
-    "url": "https://qiita.com/ennagara128/items/7b149acc0ae4e43471cf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-10-29T22:30:50.436193+00:00"
-  },
-  {
-    "url": "https://skypilot.ai/blog/grace-blackwell-needs-a-new-scheduler",
-    "sent_at": "2026-10-29T22:30:50.436193+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2610/29/2000002679/",
-    "sent_at": "2026-10-29T22:30:50.436193+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2610/29/2000002693/",
-    "sent_at": "2026-10-29T22:30:50.436193+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2610/29/2000002690/",
-    "sent_at": "2026-10-29T22:30:50.436193+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2610/29/news015.html",
-    "sent_at": "2026-10-29T22:30:50.436193+00:00"
-  },
-  {
-    "url": "https://github.com/xqlsystems/xarray-sql/blob/6debe2495dcb4e8fac20ab97df5b89baae2a31a6/benchmarks/ml/01_attention.py",
-    "sent_at": "2026-10-30T22:30:55.280997+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/pcuser/articles/2610/30/news081.html",
-    "sent_at": "2026-10-30T22:30:55.280997+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/pcuser/articles/2610/30/news051.html",
-    "sent_at": "2026-10-30T22:30:55.280997+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/business/articles/2610/30/news044.html",
-    "sent_at": "2026-10-30T22:30:55.280997+00:00"
-  },
-  {
-    "url": "https://status.linode.com/incidents/nt58zhx3pmgm",
-    "sent_at": "2026-10-30T22:30:55.280997+00:00"
-  },
-  {
-    "url": "https://status.bunny.net/incidents/p6gf1by9kr7m",
-    "sent_at": "2026-10-30T22:30:55.280997+00:00"
-  },
-  {
-    "url": "https://newsletter.signoz.io/p/ai-isnt-replacing-sres-its-deskilling",
-    "sent_at": "2026-10-30T22:30:55.280997+00:00"
-  },
-  {
-    "url": "https://zenn.dev/layerx/articles/a277f83a93d300",
-    "sent_at": "2026-10-30T22:30:55.280997+00:00"
-  },
-  {
-    "url": "https://zenn.dev/karamage/articles/ac71f1c89c73ff",
-    "sent_at": "2026-10-30T22:30:55.280997+00:00"
-  },
-  {
-    "url": "https://qiita.com/tsukasa_japan/items/b8bca096170d087e271d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-10-30T22:30:55.280997+00:00"
-  },
-  {
     "url": "https://www.itmedia.co.jp/pcuser/articles/2611/01/news003.html",
     "sent_at": "2026-10-31T22:30:46.425450+00:00"
   },
@@ -1238,5 +1158,45 @@
   {
     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
     "sent_at": "2026-11-28T22:30:47.986876+00:00"
+  },
+  {
+    "url": "https://qiita.com/k2_naka/items/7ae283ff0157c35aee60?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-11-29T22:30:58.934727+00:00"
+  },
+  {
+    "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+    "sent_at": "2026-11-29T22:30:58.934727+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/mobile/articles/2611/29/news029.html",
+    "sent_at": "2026-11-29T22:30:58.934727+00:00"
+  },
+  {
+    "url": "https://qiita.com/songchong/items/cf50402859f6d83f9024?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-11-29T22:30:58.934727+00:00"
+  },
+  {
+    "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+    "sent_at": "2026-11-29T22:30:58.934727+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/mobile/articles/2611/29/news067.html",
+    "sent_at": "2026-11-29T22:30:58.934727+00:00"
+  },
+  {
+    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "sent_at": "2026-11-29T22:30:58.934727+00:00"
+  },
+  {
+    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+    "sent_at": "2026-11-29T22:30:58.934727+00:00"
+  },
+  {
+    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "sent_at": "2026-11-29T22:30:58.934727+00:00"
+  },
+  {
+    "url": "https://danilafe.com/blog/verifiable_language/",
+    "sent_at": "2026-11-29T22:30:58.934727+00:00"
   }
 ]

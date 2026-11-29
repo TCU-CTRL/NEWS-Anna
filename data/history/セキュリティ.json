@@ -1,85 +1,5 @@
 [
   {
-    "url": "https://thehackernews.com/2026/10/china-linked-hackers-exploited-vmware.html",
-    "sent_at": "2026-10-29T22:30:58.035788+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/10/29/170430",
-    "sent_at": "2026-10-29T22:30:58.035788+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/10/attacker-tried-to-exploit-alpine-linuxs.html",
-    "sent_at": "2026-10-29T22:30:58.035788+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192142",
-    "sent_at": "2026-10-29T22:30:58.035788+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/10/github-launches-npm-firewall-to-block.html",
-    "sent_at": "2026-10-29T22:30:58.035788+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/10/cisco-patches-actively-exploited-asa.html",
-    "sent_at": "2026-10-29T22:30:58.035788+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-cisco-sd-wan-flaw-to-deploy-custom-keydrift-malware/",
-    "sent_at": "2026-10-29T22:30:58.035788+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192097",
-    "sent_at": "2026-10-29T22:30:58.035788+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192102",
-    "sent_at": "2026-10-29T22:30:58.035788+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-firewall-zero-day-exploited-to-crash-ssl-vpn-devices/",
-    "sent_at": "2026-10-29T22:30:58.035788+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors/",
-    "sent_at": "2026-10-30T22:31:02.040327+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/10/wordpress-rce-flaw-draws-nearly-63000.html",
-    "sent_at": "2026-10-30T22:31:02.040327+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/10/official-claude-code-vs-code-extension.html",
-    "sent_at": "2026-10-30T22:31:02.040327+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/10/cisa-adds-actively-exploited-gitlab-rce.html",
-    "sent_at": "2026-10-30T22:31:02.040327+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/10/hackers-actively-exploit-highly.html",
-    "sent_at": "2026-10-30T22:31:02.040327+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/10/30/120732",
-    "sent_at": "2026-10-30T22:31:02.040327+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/10/30/230303",
-    "sent_at": "2026-10-30T22:31:02.040327+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-critical-commerce-core-flaw-exploited-in-attacks/",
-    "sent_at": "2026-10-30T22:31:02.040327+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192222",
-    "sent_at": "2026-10-30T22:31:02.040327+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192200",
-    "sent_at": "2026-10-30T22:31:02.040327+00:00"
-  },
-  {
     "url": "https://thehackernews.com/2026/10/attackers-chain-three-ivanti-connect.html",
     "sent_at": "2026-10-31T22:30:53.146732+00:00"
   },
@@ -1238,5 +1158,45 @@
   {
     "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
     "sent_at": "2026-11-28T22:30:55.111724+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
+    "sent_at": "2026-11-29T22:31:05.360153+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html",
+    "sent_at": "2026-11-29T22:31:05.360153+00:00"
+  },
+  {
+    "url": "https://www.jpcert.or.jp/newsflash/2026111901.html",
+    "sent_at": "2026-11-29T22:31:05.360153+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
+    "sent_at": "2026-11-29T22:31:05.360153+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
+    "sent_at": "2026-11-29T22:31:05.360153+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "sent_at": "2026-11-29T22:31:05.360153+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/21/002438",
+    "sent_at": "2026-11-29T22:31:05.360153+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/12/151939",
+    "sent_at": "2026-11-29T22:31:05.360153+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/11/094815",
+    "sent_at": "2026-11-29T22:31:05.360153+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/193422",
+    "sent_at": "2026-11-29T22:31:05.360153+00:00"
   }
 ]
