@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://www.itmedia.co.jp/pcuser/articles/2611/01/news003.html",
-    "sent_at": "2026-10-31T22:30:46.425450+00:00"
-  },
-  {
-    "url": "https://qiita.com/tamaoki_t/items/d68f0cf4883100546e7b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-10-31T22:30:46.425450+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2610/31/news009.html",
-    "sent_at": "2026-10-31T22:30:46.425450+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2610/31/news012.html",
-    "sent_at": "2026-10-31T22:30:46.425450+00:00"
-  },
-  {
-    "url": "https://github.com/kerlenton/bootgpt",
-    "sent_at": "2026-10-31T22:30:46.425450+00:00"
-  },
-  {
-    "url": "https://www.parameter.ai/labs/we-found-a-gap-at-openai",
-    "sent_at": "2026-10-31T22:30:46.425450+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2610/31/news008.html",
-    "sent_at": "2026-10-31T22:30:46.425450+00:00"
-  },
-  {
-    "url": "https://qiita.com/kaiyaku_iyada/items/814d3a8b8c3ddc4e8538?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-10-31T22:30:46.425450+00:00"
-  },
-  {
-    "url": "https://qiita.com/yukihayama/items/ccfccdd1970291a9a834?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-10-31T22:30:46.425450+00:00"
-  },
-  {
-    "url": "https://zenn.dev/mrs1669/articles/20261031_visionos-dismiss-immersive-space",
-    "sent_at": "2026-10-31T22:30:46.425450+00:00"
-  },
-  {
     "url": "https://www.itmedia.co.jp/news/article/2611/01/2000002776/",
     "sent_at": "2026-11-01T22:30:46.772337+00:00"
   },
@@ -1198,5 +1158,45 @@
   {
     "url": "https://danilafe.com/blog/verifiable_language/",
     "sent_at": "2026-11-29T22:30:58.934727+00:00"
+  },
+  {
+    "url": "https://zenn.dev/toridelaw/articles/4f584b0d7577ba",
+    "sent_at": "2026-11-30T22:30:50.930144+00:00"
+  },
+  {
+    "url": "https://zenn.dev/nextbeat/articles/6c41f470a0bfc5",
+    "sent_at": "2026-11-30T22:30:50.930144+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003559/",
+    "sent_at": "2026-11-30T22:30:50.930144+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news018.html",
+    "sent_at": "2026-11-30T22:30:50.930144+00:00"
+  },
+  {
+    "url": "https://zenn.dev/upgradetech/articles/0b3b52ecd807f1",
+    "sent_at": "2026-11-30T22:30:50.930144+00:00"
+  },
+  {
+    "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
+    "sent_at": "2026-11-30T22:30:50.930144+00:00"
+  },
+  {
+    "url": "https://zenn.dev/nexta_/articles/3ed734d642d1a7",
+    "sent_at": "2026-11-30T22:30:50.930144+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/mobile/articles/2611/30/news079.html",
+    "sent_at": "2026-11-30T22:30:50.930144+00:00"
+  },
+  {
+    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "sent_at": "2026-11-30T22:30:50.930144+00:00"
+  },
+  {
+    "url": "https://qiita.com/nuco_d/items/281e0383bf23d851890d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-11-30T22:30:50.930144+00:00"
   }
 ]
