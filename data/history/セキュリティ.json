@@ -1,85 +1,5 @@
 [
   {
-    "url": "https://www.security-next.com/192262",
-    "sent_at": "2026-11-02T22:31:30.840385+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/weekly-recap-critical-cves-linux-ddos.html",
-    "sent_at": "2026-11-02T22:31:30.840385+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/google-disrupts-13-million-device.html",
-    "sent_at": "2026-11-02T22:31:30.840385+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/critical-langflow-flaws-could-let.html",
-    "sent_at": "2026-11-02T22:31:30.840385+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/is-your-soc-ready-for-ai-agents.html",
-    "sent_at": "2026-11-02T22:31:30.840385+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/ivanti-patches-two-more-connect-secure-zero-days-chained-in-attacks/",
-    "sent_at": "2026-11-02T22:31:30.840385+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192279",
-    "sent_at": "2026-11-02T22:31:30.840385+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/",
-    "sent_at": "2026-11-02T22:31:30.840385+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/btcpay-server-warns-of-hot-wallet-thefts-targeting-outdated-instances/",
-    "sent_at": "2026-11-02T22:31:30.840385+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/over-1-000-gitlab-servers-vulnerable-to-code-execution-attacks/",
-    "sent_at": "2026-11-02T22:31:30.840385+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/attackers-exploit-critical-siemens.html",
-    "sent_at": "2026-11-03T22:31:00.080123+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/red-hat-patches-98-rated-linux-tcp-rce.html",
-    "sent_at": "2026-11-03T22:31:00.080123+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/barracuda-flaws-could-be-chained-to.html",
-    "sent_at": "2026-11-03T22:31:00.080123+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/attackers-target-unpatched.html",
-    "sent_at": "2026-11-03T22:31:00.080123+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/binance-reveals-how-fake-job-interviews.html",
-    "sent_at": "2026-11-03T22:31:00.080123+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/google-warns-llmjacking-attacks-are.html",
-    "sent_at": "2026-11-03T22:31:00.080123+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192310",
-    "sent_at": "2026-11-03T22:31:00.080123+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/cpguard-update-channel-hijacked-to.html",
-    "sent_at": "2026-11-03T22:31:00.080123+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-hijack-cpguard-autoupdate-to-deploy-backdoor-steal-data/",
-    "sent_at": "2026-11-03T22:31:00.080123+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/russia-aligned-gorbag-hackers-exploit.html",
-    "sent_at": "2026-11-03T22:31:00.080123+00:00"
-  },
-  {
     "url": "https://piyolog.hatenadiary.jp/entry/2026/11/04/191450",
     "sent_at": "2026-11-04T22:31:00.015097+00:00"
   },
@@ -1238,5 +1158,45 @@
   {
     "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
     "sent_at": "2026-12-02T22:31:11.361979+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+    "sent_at": "2026-12-03T22:31:00.751740+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/193718",
+    "sent_at": "2026-12-03T22:31:00.751740+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/193685",
+    "sent_at": "2026-12-03T22:31:00.751740+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/193690",
+    "sent_at": "2026-12-03T22:31:00.751740+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+    "sent_at": "2026-12-03T22:31:00.751740+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+    "sent_at": "2026-12-03T22:31:00.751740+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+    "sent_at": "2026-12-03T22:31:00.751740+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "sent_at": "2026-12-03T22:31:00.751740+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+    "sent_at": "2026-12-03T22:31:00.751740+00:00"
+  },
+  {
+    "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+    "sent_at": "2026-12-03T22:31:00.751740+00:00"
   }
 ]
