@@ -1198,5 +1198,45 @@
   {
     "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
     "sent_at": "2026-12-03T22:31:00.751740+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/05/032943",
+    "sent_at": "2026-12-04T22:30:56.463325+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+    "sent_at": "2026-12-04T22:30:56.463325+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/172241",
+    "sent_at": "2026-12-04T22:30:56.463325+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "sent_at": "2026-12-04T22:30:56.463325+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
+    "sent_at": "2026-12-04T22:30:56.463325+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+    "sent_at": "2026-12-04T22:30:56.463325+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "sent_at": "2026-12-04T22:30:56.463325+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "sent_at": "2026-12-04T22:30:56.463325+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+    "sent_at": "2026-12-04T22:30:56.463325+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "sent_at": "2026-12-04T22:30:56.463325+00:00"
   }
 ]
