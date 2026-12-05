@@ -1,85 +1,5 @@
 [
   {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/04/191450",
-    "sent_at": "2026-11-04T22:31:00.015097+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/05/015717",
-    "sent_at": "2026-11-04T22:31:00.015097+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/cisa-confirms-hackers-exploiting.html",
-    "sent_at": "2026-11-04T22:31:00.015097+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/zyxel-fixes-zero-day-exploited-to-hack-nearly-1-000-network-switches/",
-    "sent_at": "2026-11-04T22:31:00.015097+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/google-patches-critical-android-flaw.html",
-    "sent_at": "2026-11-04T22:31:00.015097+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/sonicwall-wont-patch-eol-gms-flaws-that.html",
-    "sent_at": "2026-11-04T22:31:00.015097+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-wordpress-rce-flaw-as-actively-exploited-in-attacks/",
-    "sent_at": "2026-11-04T22:31:00.015097+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/04/132901",
-    "sent_at": "2026-11-04T22:31:00.015097+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192322",
-    "sent_at": "2026-11-04T22:31:00.015097+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/apt29-linked-hackers-hijack-web.html",
-    "sent_at": "2026-11-04T22:31:00.015097+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/05/095634",
-    "sent_at": "2026-11-05T22:31:00.679333+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-patched-apple-flaw-to.html",
-    "sent_at": "2026-11-05T22:31:00.679333+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261105.html#12",
-    "sent_at": "2026-11-05T22:31:00.679333+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/05/133509",
-    "sent_at": "2026-11-05T22:31:00.679333+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192378",
-    "sent_at": "2026-11-05T22:31:00.679333+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192381",
-    "sent_at": "2026-11-05T22:31:00.679333+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/threatsday-apache-ofbiz-rce-dreamhost.html",
-    "sent_at": "2026-11-05T22:31:00.679333+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/backdoored-docker-image-for-artex-ai.html",
-    "sent_at": "2026-11-05T22:31:00.679333+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
-    "sent_at": "2026-11-05T22:31:00.679333+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-backdoor-linux-servers-using-trojanized-cwp-web-server/",
-    "sent_at": "2026-11-05T22:31:00.679333+00:00"
-  },
-  {
     "url": "https://piyolog.hatenadiary.jp/entry/2026/11/06/120149",
     "sent_at": "2026-11-06T22:31:00.192351+00:00"
   },
@@ -1238,5 +1158,45 @@
   {
     "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
     "sent_at": "2026-12-04T22:30:56.463325+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "sent_at": "2026-12-05T22:31:31.552776+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "sent_at": "2026-12-05T22:31:31.552776+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "sent_at": "2026-12-05T22:31:31.552776+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "sent_at": "2026-12-05T22:31:31.552776+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "sent_at": "2026-12-05T22:31:31.552776+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/18/100525",
+    "sent_at": "2026-12-05T22:31:31.552776+00:00"
+  },
+  {
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#2",
+    "sent_at": "2026-12-05T22:31:31.552776+00:00"
+  },
+  {
+    "url": "https://jvn.jp/vu/JVNVU93781704/",
+    "sent_at": "2026-12-05T22:31:31.552776+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "sent_at": "2026-12-05T22:31:31.552776+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+    "sent_at": "2026-12-05T22:31:31.552776+00:00"
   }
 ]

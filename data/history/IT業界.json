@@ -1,85 +1,5 @@
 [
   {
-    "url": "https://news.ycombinator.com/item?id=50368804",
-    "sent_at": "2026-11-04T22:30:51.824809+00:00"
-  },
-  {
-    "url": "https://zenn.dev/nanana_sk/articles/nikke-launcher-incident",
-    "sent_at": "2026-11-04T22:30:51.824809+00:00"
-  },
-  {
-    "url": "https://openai.com/index/openai-to-acquire-pierre/",
-    "sent_at": "2026-11-04T22:30:51.824809+00:00"
-  },
-  {
-    "url": "https://zenn.dev/noetra_techblog/articles/0cea39ce67d2c2",
-    "sent_at": "2026-11-04T22:30:51.824809+00:00"
-  },
-  {
-    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-amazon-bedrock-managed-agents-powered-by-openai-q3-service-availability-updates-kiro-workflows-and-more-october-5-2026/",
-    "sent_at": "2026-11-04T22:30:51.824809+00:00"
-  },
-  {
-    "url": "https://www.qualcomm.com/data-center/products/cloud-ai-100-ultra",
-    "sent_at": "2026-11-04T22:30:51.824809+00:00"
-  },
-  {
-    "url": "https://qiita.com/Syoitu/items/9364a0a175893bb15219?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-04T22:30:51.824809+00:00"
-  },
-  {
-    "url": "https://qiita.com/hokutoh/items/40345cc114ab364a49a9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-04T22:30:51.824809+00:00"
-  },
-  {
-    "url": "https://zenn.dev/o8n/articles/isucon2026-app-agent-retrospective",
-    "sent_at": "2026-11-04T22:30:51.824809+00:00"
-  },
-  {
-    "url": "https://zenn.dev/team_zenn/articles/opencode-docker-actions-ai-pentest",
-    "sent_at": "2026-11-04T22:30:51.824809+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/05/2000002894/",
-    "sent_at": "2026-11-05T22:30:54.410100+00:00"
-  },
-  {
-    "url": "https://qiita.com/suwa_nobu/items/f09fceeb70b7a68aa4f7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-05T22:30:54.410100+00:00"
-  },
-  {
-    "url": "https://github.com/rivet-dev/rivet",
-    "sent_at": "2026-11-05T22:30:54.410100+00:00"
-  },
-  {
-    "url": "https://qiita.com/MURAMASA2470/items/0e59f2f6d037aa5e7ea8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-05T22:30:54.410100+00:00"
-  },
-  {
-    "url": "https://www.cve.org/CVERecord?id=CVE-2026-83844",
-    "sent_at": "2026-11-05T22:30:54.410100+00:00"
-  },
-  {
-    "url": "https://claude.ai/artifact/L8qsMc3SorytGW3LA81nYf",
-    "sent_at": "2026-11-05T22:30:54.410100+00:00"
-  },
-  {
-    "url": "https://zenn.dev/pomcho555/articles/c455d086ec47af",
-    "sent_at": "2026-11-05T22:30:54.410100+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/mobile/articles/2611/05/news092.html",
-    "sent_at": "2026-11-05T22:30:54.410100+00:00"
-  },
-  {
-    "url": "https://qiita.com/watarun97/items/18cda2ec0d4a87e9c085?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-05T22:30:54.410100+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/business/articles/2611/05/news087.html",
-    "sent_at": "2026-11-05T22:30:54.410100+00:00"
-  },
-  {
     "url": "https://www.itmedia.co.jp/news/article/2611/06/2000002962/",
     "sent_at": "2026-11-06T22:30:53.244879+00:00"
   },
@@ -1238,5 +1158,45 @@
   {
     "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
     "sent_at": "2026-12-04T22:30:48.431720+00:00"
+  },
+  {
+    "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
+    "sent_at": "2026-12-05T22:31:24.176974+00:00"
+  },
+  {
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "sent_at": "2026-12-05T22:31:24.176974+00:00"
+  },
+  {
+    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "sent_at": "2026-12-05T22:31:24.176974+00:00"
+  },
+  {
+    "url": "https://qiita.com/tomoki-miso/items/e20d6992ca6c783a6019?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-12-05T22:31:24.176974+00:00"
+  },
+  {
+    "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+    "sent_at": "2026-12-05T22:31:24.176974+00:00"
+  },
+  {
+    "url": "https://qiita.com/tou_kenichiro/items/5557ac77886d4e2e15fc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-12-05T22:31:24.176974+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/06/news003.html",
+    "sent_at": "2026-12-05T22:31:24.176974+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/05/news002.html",
+    "sent_at": "2026-12-05T22:31:24.176974+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+    "sent_at": "2026-12-05T22:31:24.176974+00:00"
+  },
+  {
+    "url": "https://d20bench.com",
+    "sent_at": "2026-12-05T22:31:24.176974+00:00"
   }
 ]
