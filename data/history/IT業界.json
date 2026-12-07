@@ -1,85 +1,5 @@
 [
   {
-    "url": "https://www.itmedia.co.jp/news/article/2611/06/2000002962/",
-    "sent_at": "2026-11-06T22:30:53.244879+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/business/articles/2611/06/news032.html",
-    "sent_at": "2026-11-06T22:30:53.244879+00:00"
-  },
-  {
-    "url": "https://github.com/anteloc/ldraw-mecha/tree/v0.5.0",
-    "sent_at": "2026-11-06T22:30:53.244879+00:00"
-  },
-  {
-    "url": "https://zenn.dev/genda_jp/articles/7b423bcd20b532",
-    "sent_at": "2026-11-06T22:30:53.244879+00:00"
-  },
-  {
-    "url": "https://qiita.com/Dash3/items/82954e7925fe63ad6a13?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-06T22:30:53.244879+00:00"
-  },
-  {
-    "url": "https://qiita.com/taquangku/items/cb89818a44f11d92e4ce?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-06T22:30:53.244879+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/business/articles/2611/06/news080.html",
-    "sent_at": "2026-11-06T22:30:53.244879+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/06/2000002976/",
-    "sent_at": "2026-11-06T22:30:53.244879+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/mobile/articles/2611/06/news078.html",
-    "sent_at": "2026-11-06T22:30:53.244879+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/pcuser/articles/2611/06/news073.html",
-    "sent_at": "2026-11-06T22:30:53.244879+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2610/30/news021.html",
-    "sent_at": "2026-11-07T22:30:51.241729+00:00"
-  },
-  {
-    "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-    "sent_at": "2026-11-07T22:30:51.241729+00:00"
-  },
-  {
-    "url": "https://zenn.dev/rescuenow/articles/4c03a548cd6589",
-    "sent_at": "2026-11-07T22:30:51.241729+00:00"
-  },
-  {
-    "url": "https://qiita.com/kassyi/items/c134f3b244368d913f09?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-07T22:30:51.241729+00:00"
-  },
-  {
-    "url": "https://qiita.com/mo__mo/items/4a8b7100b6b65a582889?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-07T22:30:51.241729+00:00"
-  },
-  {
-    "url": "https://eyesrhythm.com/",
-    "sent_at": "2026-11-07T22:30:51.241729+00:00"
-  },
-  {
-    "url": "https://hunch.net/?p=13764006",
-    "sent_at": "2026-11-07T22:30:51.241729+00:00"
-  },
-  {
-    "url": "https://github.com/hedgerow-dev/coldframe",
-    "sent_at": "2026-11-07T22:30:51.241729+00:00"
-  },
-  {
-    "url": "https://maxxbench.unlap.ai/research/why-maxxbench/",
-    "sent_at": "2026-11-07T22:30:51.241729+00:00"
-  },
-  {
-    "url": "https://mceglowski.substack.com/p/how-long-can-life-wait",
-    "sent_at": "2026-11-07T22:30:51.241729+00:00"
-  },
-  {
     "url": "https://qiita.com/cw_inada/items/1f36d18c3c60b48b4466?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "sent_at": "2026-11-08T22:30:48.046744+00:00"
   },
@@ -1238,5 +1158,45 @@
   {
     "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
     "sent_at": "2026-12-06T22:30:48.857383+00:00"
+  },
+  {
+    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "sent_at": "2026-12-07T22:30:55.098165+00:00"
+  },
+  {
+    "url": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
+    "sent_at": "2026-12-07T22:30:55.098165+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003797/",
+    "sent_at": "2026-12-07T22:30:55.098165+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+    "sent_at": "2026-12-07T22:30:55.098165+00:00"
+  },
+  {
+    "url": "https://zenn.dev/aishift/articles/8a72fe2b666ab8",
+    "sent_at": "2026-12-07T22:30:55.098165+00:00"
+  },
+  {
+    "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+    "sent_at": "2026-12-07T22:30:55.098165+00:00"
+  },
+  {
+    "url": "https://qiita.com/Gingnose/items/c92358931e3bd5c69c48?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-12-07T22:30:55.098165+00:00"
+  },
+  {
+    "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
+    "sent_at": "2026-12-07T22:30:55.098165+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
+    "sent_at": "2026-12-07T22:30:55.098165+00:00"
+  },
+  {
+    "url": "https://qiita.com/HironoK/items/7fa11f5f3460798a96e8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-12-07T22:30:55.098165+00:00"
   }
 ]
