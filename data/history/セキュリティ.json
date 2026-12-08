@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-btcpay-server-flaw-to.html",
-    "sent_at": "2026-11-08T22:30:54.781240+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/researchers-bypass-chatgpt-lockdown.html",
-    "sent_at": "2026-11-08T22:30:54.781240+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/is-your-exposure-management-platform.html",
-    "sent_at": "2026-11-08T22:30:54.781240+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/5-active-cyber-threats-that-put-us.html",
-    "sent_at": "2026-11-08T22:30:54.781240+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/10/28/214917",
-    "sent_at": "2026-11-08T22:30:54.781240+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/openai-ai-pipeline-generates-948-linux.html",
-    "sent_at": "2026-11-08T22:30:54.781240+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/msecure-warns-users-to-change-passwords.html",
-    "sent_at": "2026-11-08T22:30:54.781240+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
-    "sent_at": "2026-11-08T22:30:54.781240+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/synology-nas-devices-targeted-in.html",
-    "sent_at": "2026-11-08T22:30:54.781240+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/",
-    "sent_at": "2026-11-08T22:30:54.781240+00:00"
-  },
-  {
     "url": "https://piyolog.hatenadiary.jp/entry/2026/11/09/144357",
     "sent_at": "2026-11-09T22:30:59.716674+00:00"
   },
@@ -1198,5 +1158,45 @@
   {
     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
     "sent_at": "2026-12-07T22:31:00.726717+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/022737",
+    "sent_at": "2026-12-08T22:30:58.902578+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+    "sent_at": "2026-12-08T22:30:58.902578+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+    "sent_at": "2026-12-08T22:30:58.902578+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+    "sent_at": "2026-12-08T22:30:58.902578+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/193871",
+    "sent_at": "2026-12-08T22:30:58.902578+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/193904",
+    "sent_at": "2026-12-08T22:30:58.902578+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+    "sent_at": "2026-12-08T22:30:58.902578+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/193881",
+    "sent_at": "2026-12-08T22:30:58.902578+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/193882",
+    "sent_at": "2026-12-08T22:30:58.902578+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+    "sent_at": "2026-12-08T22:30:58.902578+00:00"
   }
 ]

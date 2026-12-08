@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://qiita.com/cw_inada/items/1f36d18c3c60b48b4466?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-08T22:30:48.046744+00:00"
-  },
-  {
-    "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
-    "sent_at": "2026-11-08T22:30:48.046744+00:00"
-  },
-  {
-    "url": "https://qiita.com/Nana_777/items/6e466fb974972a79a323?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-08T22:30:48.046744+00:00"
-  },
-  {
-    "url": "https://zenn.dev/tomipetit/articles/zero-wire-github-actions",
-    "sent_at": "2026-11-08T22:30:48.046744+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/business/articles/2611/09/news013.html",
-    "sent_at": "2026-11-08T22:30:48.046744+00:00"
-  },
-  {
-    "url": "https://ftrain.com/aboard-the-web-is-more-than-enough",
-    "sent_at": "2026-11-08T22:30:48.046744+00:00"
-  },
-  {
-    "url": "https://sergeykuhne.com/blog/fighting-ai-brain-fry",
-    "sent_at": "2026-11-08T22:30:48.046744+00:00"
-  },
-  {
-    "url": "https://mailroute.net/blog/outlook-rejecting-email-without-dmarc",
-    "sent_at": "2026-11-08T22:30:48.046744+00:00"
-  },
-  {
-    "url": "https://github.com/synchopate/llama-modchip",
-    "sent_at": "2026-11-08T22:30:48.046744+00:00"
-  },
-  {
-    "url": "https://aws.amazon.com/blogs/aws/aws-continuum-for-code-vulnerabilities-is-now-generally-available/",
-    "sent_at": "2026-11-08T22:30:48.046744+00:00"
-  },
-  {
     "url": "https://qiita.com/ryosuke_ohori/items/ada543a0201752023e25?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "sent_at": "2026-11-09T22:30:52.363915+00:00"
   },
@@ -1198,5 +1158,45 @@
   {
     "url": "https://qiita.com/HironoK/items/7fa11f5f3460798a96e8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "sent_at": "2026-12-07T22:30:55.098165+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003843/",
+    "sent_at": "2026-12-08T22:30:52.336375+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
+    "sent_at": "2026-12-08T22:30:52.336375+00:00"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "sent_at": "2026-12-08T22:30:52.336375+00:00"
+  },
+  {
+    "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
+    "sent_at": "2026-12-08T22:30:52.336375+00:00"
+  },
+  {
+    "url": "https://zenn.dev/sboai_tech/articles/17f62dbc2cfcff",
+    "sent_at": "2026-12-08T22:30:52.336375+00:00"
+  },
+  {
+    "url": "https://qiita.com/shahin0809/items/e55faa315d644e9f0491?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-12-08T22:30:52.336375+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news080.html",
+    "sent_at": "2026-12-08T22:30:52.336375+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/09/news049.html",
+    "sent_at": "2026-12-08T22:30:52.336375+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/09/news004.html",
+    "sent_at": "2026-12-08T22:30:52.336375+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/09/news005.html",
+    "sent_at": "2026-12-08T22:30:52.336375+00:00"
   }
 ]
