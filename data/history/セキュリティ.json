@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/09/144357",
-    "sent_at": "2026-11-09T22:30:59.716674+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/09/230435",
-    "sent_at": "2026-11-09T22:30:59.716674+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html",
-    "sent_at": "2026-11-09T22:30:59.716674+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/weekly-recap-sshole-exploited-apt-root.html",
-    "sent_at": "2026-11-09T22:30:59.716674+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/russian-cloud-firm-beget-rebuilds-from-scratch-after-data-wiper-attack/",
-    "sent_at": "2026-11-09T22:30:59.716674+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-sshole-openssh-flaw-to-breach-linux-systems/",
-    "sent_at": "2026-11-09T22:30:59.716674+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/09/090504",
-    "sent_at": "2026-11-09T22:30:59.716674+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/10/004128",
-    "sent_at": "2026-11-09T22:30:59.716674+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/lnbits-urges-all-operators-to-shut-down.html",
-    "sent_at": "2026-11-09T22:30:59.716674+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/n-able-takes-cloud-platform-offline-after-30-plus-zero-days-published/",
-    "sent_at": "2026-11-09T22:30:59.716674+00:00"
-  },
-  {
     "url": "https://thehackernews.com/2026/11/google-issues-chrome-security-update.html",
     "sent_at": "2026-11-10T22:30:59.137940+00:00"
   },
@@ -1198,5 +1158,45 @@
   {
     "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
     "sent_at": "2026-12-08T22:30:58.902578+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+    "sent_at": "2026-12-09T22:31:00.154432+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+    "sent_at": "2026-12-09T22:31:00.154432+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+    "sent_at": "2026-12-09T22:31:00.154432+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+    "sent_at": "2026-12-09T22:31:00.154432+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+    "sent_at": "2026-12-09T22:31:00.154432+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "sent_at": "2026-12-09T22:31:00.154432+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+    "sent_at": "2026-12-09T22:31:00.154432+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/215225",
+    "sent_at": "2026-12-09T22:31:00.154432+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/213656",
+    "sent_at": "2026-12-09T22:31:00.154432+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/193939",
+    "sent_at": "2026-12-09T22:31:00.154432+00:00"
   }
 ]
