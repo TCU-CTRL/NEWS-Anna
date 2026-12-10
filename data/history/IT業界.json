@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://zenn.dev/oikon/articles/claude-code-recipe",
-    "sent_at": "2026-11-10T22:30:52.856061+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/10/2000003070/",
-    "sent_at": "2026-11-10T22:30:52.856061+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/10/2000003050/",
-    "sent_at": "2026-11-10T22:30:52.856061+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/10/2000002975/",
-    "sent_at": "2026-11-10T22:30:52.856061+00:00"
-  },
-  {
-    "url": "https://github.com/GoogleChrome/modern-web-guidance",
-    "sent_at": "2026-11-10T22:30:52.856061+00:00"
-  },
-  {
-    "url": "https://zenn.dev/watany/articles/342b9815dd0553",
-    "sent_at": "2026-11-10T22:30:52.856061+00:00"
-  },
-  {
-    "url": "https://zenn.dev/knowledgesense/articles/bd917ed6829121",
-    "sent_at": "2026-11-10T22:30:52.856061+00:00"
-  },
-  {
-    "url": "https://zenn.dev/nttdata_tech/articles/a68fc15144b2d8",
-    "sent_at": "2026-11-10T22:30:52.856061+00:00"
-  },
-  {
-    "url": "https://qiita.com/maskot1977/items/13f63d8e80b2ea55e9e5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-10T22:30:52.856061+00:00"
-  },
-  {
-    "url": "https://qiita.com/meursyphus/items/f3c05ced6a6815c1cf0c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-10T22:30:52.856061+00:00"
-  },
-  {
     "url": "https://github.com/FrigadeHQ/yogurt",
     "sent_at": "2026-11-11T22:30:56.616305+00:00"
   },
@@ -1198,5 +1158,45 @@
   {
     "url": "https://qiita.com/yuji-arakawa/items/f3e36061a023408c2d23?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "sent_at": "2026-12-09T22:30:53.713730+00:00"
+  },
+  {
+    "url": "https://zenn.dev/bita/articles/504ba1c06f18f3",
+    "sent_at": "2026-12-10T22:31:25.248536+00:00"
+  },
+  {
+    "url": "https://zenn.dev/kmiki/books/bqml-mlops-book",
+    "sent_at": "2026-12-10T22:31:25.248536+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news004.html",
+    "sent_at": "2026-12-10T22:31:25.248536+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/11/news056.html",
+    "sent_at": "2026-12-10T22:31:25.248536+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news023.html",
+    "sent_at": "2026-12-10T22:31:25.248536+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news019.html",
+    "sent_at": "2026-12-10T22:31:25.248536+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003903/",
+    "sent_at": "2026-12-10T22:31:25.248536+00:00"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "sent_at": "2026-12-10T22:31:25.248536+00:00"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50840628",
+    "sent_at": "2026-12-10T22:31:25.248536+00:00"
+  },
+  {
+    "url": "https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11",
+    "sent_at": "2026-12-10T22:31:25.248536+00:00"
   }
 ]
