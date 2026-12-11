@@ -1198,5 +1198,45 @@
   {
     "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
     "sent_at": "2026-12-10T22:31:32.064272+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "sent_at": "2026-12-11T22:30:58.766818+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "sent_at": "2026-12-11T22:30:58.766818+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "sent_at": "2026-12-11T22:30:58.766818+00:00"
+  },
+  {
+    "url": "https://www.jpcert.or.jp/newsflash/2026121101.html",
+    "sent_at": "2026-12-11T22:30:58.766818+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "sent_at": "2026-12-11T22:30:58.766818+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+    "sent_at": "2026-12-11T22:30:58.766818+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194044",
+    "sent_at": "2026-12-11T22:30:58.766818+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194076",
+    "sent_at": "2026-12-11T22:30:58.766818+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+    "sent_at": "2026-12-11T22:30:58.766818+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+    "sent_at": "2026-12-11T22:30:58.766818+00:00"
   }
 ]
