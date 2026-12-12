@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://github.com/FrigadeHQ/yogurt",
-    "sent_at": "2026-11-11T22:30:56.616305+00:00"
-  },
-  {
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-    "sent_at": "2026-11-11T22:30:56.616305+00:00"
-  },
-  {
-    "url": "https://news.ycombinator.com/item?id=50455811",
-    "sent_at": "2026-11-11T22:30:56.616305+00:00"
-  },
-  {
-    "url": "https://zenn.dev/tree_and_tree/articles/thoughts-on-claude-fable-5-2",
-    "sent_at": "2026-11-11T22:30:56.616305+00:00"
-  },
-  {
-    "url": "https://qiita.com/N-Kyo/items/23697fc1e92c288b426b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-11T22:30:56.616305+00:00"
-  },
-  {
-    "url": "https://qiita.com/shirok/items/bb1797084e149519279e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-11T22:30:56.616305+00:00"
-  },
-  {
-    "url": "https://zenn.dev/pksha/articles/laplace-build-guide",
-    "sent_at": "2026-11-11T22:30:56.616305+00:00"
-  },
-  {
-    "url": "https://zenn.dev/garasubo/articles/72340052cdd871",
-    "sent_at": "2026-11-11T22:30:56.616305+00:00"
-  },
-  {
-    "url": "https://zenn.dev/peoplex_blog/articles/2611-what-to-face-when-ai-builds-fast",
-    "sent_at": "2026-11-11T22:30:56.616305+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/business/articles/2611/12/news012.html",
-    "sent_at": "2026-11-11T22:30:56.616305+00:00"
-  },
-  {
     "url": "https://news.ycombinator.com/item?id=50471281",
     "sent_at": "2026-11-12T22:30:59.488022+00:00"
   },
@@ -1238,5 +1198,45 @@
   {
     "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
     "sent_at": "2026-12-11T22:30:51.150304+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+    "sent_at": "2026-12-12T22:30:57.360113+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/mobile/articles/2612/12/news005.html",
+    "sent_at": "2026-12-12T22:30:57.360113+00:00"
+  },
+  {
+    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+    "sent_at": "2026-12-12T22:30:57.360113+00:00"
+  },
+  {
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "sent_at": "2026-12-12T22:30:57.360113+00:00"
+  },
+  {
+    "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+    "sent_at": "2026-12-12T22:30:57.360113+00:00"
+  },
+  {
+    "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
+    "sent_at": "2026-12-12T22:30:57.360113+00:00"
+  },
+  {
+    "url": "https://qiita.com/10long/items/cbd0f8cddfe54440b1c9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-12-12T22:30:57.360113+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/13/news005.html",
+    "sent_at": "2026-12-12T22:30:57.360113+00:00"
+  },
+  {
+    "url": "https://100toolkit.com/blog/uvb-76/",
+    "sent_at": "2026-12-12T22:30:57.360113+00:00"
+  },
+  {
+    "url": "https://github.com/tuct/alpstuga-esphome",
+    "sent_at": "2026-12-12T22:30:57.360113+00:00"
   }
 ]

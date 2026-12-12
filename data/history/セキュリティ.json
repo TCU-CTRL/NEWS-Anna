@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/11/125745",
-    "sent_at": "2026-11-11T22:31:06.426304+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/n-able-releases-security-hotfixes-for-zero-day-vulnerabilities/",
-    "sent_at": "2026-11-11T22:31:06.426304+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/critical-zoom-workplace-flaw-could.html",
-    "sent_at": "2026-11-11T22:31:06.426304+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/cisco-broadworks-and-openwave-flaws.html",
-    "sent_at": "2026-11-11T22:31:06.426304+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/microsoft-patches-1259-flaws-including.html",
-    "sent_at": "2026-11-11T22:31:06.426304+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/ebpf-rootkits-why-underground-actors-are-taking-notice/",
-    "sent_at": "2026-11-11T22:31:06.426304+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#14",
-    "sent_at": "2026-11-11T22:31:06.426304+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/11/075305",
-    "sent_at": "2026-11-11T22:31:06.426304+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192672",
-    "sent_at": "2026-11-11T22:31:06.426304+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/microsoft-researchers-show-ai-agents.html",
-    "sent_at": "2026-11-11T22:31:06.426304+00:00"
-  },
-  {
     "url": "https://thehackernews.com/2026/11/screenconnect-attacks-target-at-least.html",
     "sent_at": "2026-11-12T22:31:04.946130+00:00"
   },
@@ -1238,5 +1198,45 @@
   {
     "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
     "sent_at": "2026-12-11T22:30:58.766818+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "sent_at": "2026-12-12T22:31:04.274944+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "sent_at": "2026-12-12T22:31:04.274944+00:00"
+  },
+  {
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#3",
+    "sent_at": "2026-12-12T22:31:04.274944+00:00"
+  },
+  {
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#10",
+    "sent_at": "2026-12-12T22:31:04.274944+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194038",
+    "sent_at": "2026-12-12T22:31:04.274944+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/193997",
+    "sent_at": "2026-12-12T22:31:04.274944+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/193980",
+    "sent_at": "2026-12-12T22:31:04.274944+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/193995",
+    "sent_at": "2026-12-12T22:31:04.274944+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/193953",
+    "sent_at": "2026-12-12T22:31:04.274944+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "sent_at": "2026-12-12T22:31:04.274944+00:00"
   }
 ]
