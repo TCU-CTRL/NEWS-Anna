@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://thehackernews.com/2026/11/screenconnect-attacks-target-at-least.html",
-    "sent_at": "2026-11-12T22:31:04.946130+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/citrix-patches-12-netscaler-and-secure.html",
-    "sent_at": "2026-11-12T22:31:04.946130+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/sckit-malware-targets-screenconnect.html",
-    "sent_at": "2026-11-12T22:31:04.946130+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/ptc-patches-critical-windchill-and.html",
-    "sent_at": "2026-11-12T22:31:04.946130+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
-    "sent_at": "2026-11-12T22:31:04.946130+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw/",
-    "sent_at": "2026-11-12T22:31:04.946130+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/12/113829",
-    "sent_at": "2026-11-12T22:31:04.946130+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192699",
-    "sent_at": "2026-11-12T22:31:04.946130+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192735",
-    "sent_at": "2026-11-12T22:31:04.946130+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192727",
-    "sent_at": "2026-11-12T22:31:04.946130+00:00"
-  },
-  {
     "url": "https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html",
     "sent_at": "2026-11-13T22:30:59.308817+00:00"
   },
@@ -1238,5 +1198,45 @@
   {
     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
     "sent_at": "2026-12-12T22:31:04.274944+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056",
+    "sent_at": "2026-12-13T22:30:57.421823+00:00"
+  },
+  {
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html#1",
+    "sent_at": "2026-12-13T22:30:57.421823+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194023",
+    "sent_at": "2026-12-13T22:30:57.421823+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/193982",
+    "sent_at": "2026-12-13T22:30:57.421823+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "sent_at": "2026-12-13T22:30:57.421823+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "sent_at": "2026-12-13T22:30:57.421823+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+    "sent_at": "2026-12-13T22:30:57.421823+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+    "sent_at": "2026-12-13T22:30:57.421823+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "sent_at": "2026-12-13T22:30:57.421823+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "sent_at": "2026-12-13T22:30:57.421823+00:00"
   }
 ]

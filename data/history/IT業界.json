@@ -1,85 +1,5 @@
 [
   {
-    "url": "https://news.ycombinator.com/item?id=50471281",
-    "sent_at": "2026-11-12T22:30:59.488022+00:00"
-  },
-  {
-    "url": "https://qiita.com/suwa_nobu/items/1dd9df248ee6f4c9dfd4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-12T22:30:59.488022+00:00"
-  },
-  {
-    "url": "https://qiita.com/ryosuke_ohori/items/5c560c086d8c92173ac7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-12T22:30:59.488022+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/business/articles/2611/12/news029.html",
-    "sent_at": "2026-11-12T22:30:59.488022+00:00"
-  },
-  {
-    "url": "https://ray.hatchet.run",
-    "sent_at": "2026-11-12T22:30:59.488022+00:00"
-  },
-  {
-    "url": "https://github.com/Parcha-ai/agentrun/blob/main/README.md",
-    "sent_at": "2026-11-12T22:30:59.488022+00:00"
-  },
-  {
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-    "sent_at": "2026-11-12T22:30:59.488022+00:00"
-  },
-  {
-    "url": "https://github.com/hyperionaidev/smolmaxxing/",
-    "sent_at": "2026-11-12T22:30:59.488022+00:00"
-  },
-  {
-    "url": "https://zenn.dev/dress_code/articles/568fd547315abe",
-    "sent_at": "2026-11-12T22:30:59.488022+00:00"
-  },
-  {
-    "url": "https://zenn.dev/tokium_dev/articles/llm-admin-interface",
-    "sent_at": "2026-11-12T22:30:59.488022+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/13/2000003110/",
-    "sent_at": "2026-11-13T22:30:50.585763+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/13/2000003162/",
-    "sent_at": "2026-11-13T22:30:50.585763+00:00"
-  },
-  {
-    "url": "https://qiita.com/ryosuke_ohori/items/17995524b433cf04fd55?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-13T22:30:50.585763+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/mobile/articles/2611/13/news081.html",
-    "sent_at": "2026-11-13T22:30:50.585763+00:00"
-  },
-  {
-    "url": "https://mag.executive.itmedia.co.jp/executive/article/2611/13/2000003081/",
-    "sent_at": "2026-11-13T22:30:50.585763+00:00"
-  },
-  {
-    "url": "https://qiita.com/roripika/items/bdeb5537efc1f27af726?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-13T22:30:50.585763+00:00"
-  },
-  {
-    "url": "https://zenn.dev/ojey/articles/isucon2026-kansousen",
-    "sent_at": "2026-11-13T22:30:50.585763+00:00"
-  },
-  {
-    "url": "https://qiita.com/hiroshi_ito9854/items/a3ea4d3db0d45f12f500?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-13T22:30:50.585763+00:00"
-  },
-  {
-    "url": "https://qiita.com/ntaka329/items/012ad27328ecaae1c469?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-13T22:30:50.585763+00:00"
-  },
-  {
-    "url": "https://qiita.com/suwa_nobu/items/40e9eba3a7d99a2a485b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-13T22:30:50.585763+00:00"
-  },
-  {
     "url": "https://www.itmedia.co.jp/pcuser/articles/2611/15/news004.html",
     "sent_at": "2026-11-14T22:30:51.884842+00:00"
   },
@@ -1238,5 +1158,45 @@
   {
     "url": "https://github.com/tuct/alpstuga-esphome",
     "sent_at": "2026-12-12T22:30:57.360113+00:00"
+  },
+  {
+    "url": "https://zenn.dev/nttdata_tech/articles/2bb03e9ae0b0c6",
+    "sent_at": "2026-12-13T22:30:51.249164+00:00"
+  },
+  {
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "sent_at": "2026-12-13T22:30:51.249164+00:00"
+  },
+  {
+    "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
+    "sent_at": "2026-12-13T22:30:51.249164+00:00"
+  },
+  {
+    "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check",
+    "sent_at": "2026-12-13T22:30:51.249164+00:00"
+  },
+  {
+    "url": "https://zenn.dev/microsoft/articles/261212-lean-at-zennfess",
+    "sent_at": "2026-12-13T22:30:51.249164+00:00"
+  },
+  {
+    "url": "https://qiita.com/ikeda_takato/items/0412658c0080e606a3a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-12-13T22:30:51.249164+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news023.html",
+    "sent_at": "2026-12-13T22:30:51.249164+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/14/news017.html",
+    "sent_at": "2026-12-13T22:30:51.249164+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/mobile/articles/2612/13/news006.html",
+    "sent_at": "2026-12-13T22:30:51.249164+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+    "sent_at": "2026-12-13T22:30:51.249164+00:00"
   }
 ]
