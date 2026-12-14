@@ -1,85 +1,5 @@
 [
   {
-    "url": "https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html",
-    "sent_at": "2026-11-13T22:30:59.308817+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/silentair-hijacks-asian-telecom.html",
-    "sent_at": "2026-11-13T22:30:59.308817+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/13/162738",
-    "sent_at": "2026-11-13T22:30:59.308817+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192718",
-    "sent_at": "2026-11-13T22:30:59.308817+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/13/114230",
-    "sent_at": "2026-11-13T22:30:59.308817+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192789",
-    "sent_at": "2026-11-13T22:30:59.308817+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192648",
-    "sent_at": "2026-11-13T22:30:59.308817+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html",
-    "sent_at": "2026-11-13T22:30:59.308817+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192808",
-    "sent_at": "2026-11-13T22:30:59.308817+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192662",
-    "sent_at": "2026-11-13T22:30:59.308817+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html",
-    "sent_at": "2026-11-14T22:30:59.397497+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
-    "sent_at": "2026-11-14T22:30:59.397497+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#6",
-    "sent_at": "2026-11-14T22:30:59.397497+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/newsflash/2026110901.html",
-    "sent_at": "2026-11-14T22:30:59.397497+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#2",
-    "sent_at": "2026-11-14T22:30:59.397497+00:00"
-  },
-  {
-    "url": "https://jvn.jp/vu/JVNVU98641453/",
-    "sent_at": "2026-11-14T22:30:59.397497+00:00"
-  },
-  {
-    "url": "https://jvn.jp/vu/JVNVU99429639/",
-    "sent_at": "2026-11-14T22:30:59.397497+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192730",
-    "sent_at": "2026-11-14T22:30:59.397497+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/",
-    "sent_at": "2026-11-14T22:30:59.397497+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#12",
-    "sent_at": "2026-11-14T22:30:59.397497+00:00"
-  },
-  {
     "url": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
     "sent_at": "2026-11-15T22:30:59.009420+00:00"
   },
@@ -1238,5 +1158,45 @@
   {
     "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
     "sent_at": "2026-12-13T22:30:57.421823+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "sent_at": "2026-12-14T22:31:13.243685+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "sent_at": "2026-12-14T22:31:13.243685+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+    "sent_at": "2026-12-14T22:31:13.243685+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+    "sent_at": "2026-12-14T22:31:13.243685+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194111",
+    "sent_at": "2026-12-14T22:31:13.243685+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+    "sent_at": "2026-12-14T22:31:13.243685+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/14/144323",
+    "sent_at": "2026-12-14T22:31:13.243685+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194113",
+    "sent_at": "2026-12-14T22:31:13.243685+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194116",
+    "sent_at": "2026-12-14T22:31:13.243685+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194109",
+    "sent_at": "2026-12-14T22:31:13.243685+00:00"
   }
 ]
