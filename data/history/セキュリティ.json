@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
-    "sent_at": "2026-11-15T22:30:59.009420+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html",
-    "sent_at": "2026-11-15T22:30:59.009420+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
-    "sent_at": "2026-11-15T22:30:59.009420+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/",
-    "sent_at": "2026-11-15T22:30:59.009420+00:00"
-  },
-  {
-    "url": "https://jvn.jp/jp/JVN76799957/",
-    "sent_at": "2026-11-15T22:30:59.009420+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/new-signdrop-zero-day-exploit-turns.html",
-    "sent_at": "2026-11-15T22:30:59.009420+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/186-fake-ai-domains-redirect-users-to.html",
-    "sent_at": "2026-11-15T22:30:59.009420+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/threatsday-59-linux-kernel-bugs-falcon.html",
-    "sent_at": "2026-11-15T22:30:59.009420+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/new-n-central-exploits-work-against.html",
-    "sent_at": "2026-11-15T22:30:59.009420+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/critical-pre-auth-mongodb-flaw-cve-2026.html",
-    "sent_at": "2026-11-15T22:30:59.009420+00:00"
-  },
-  {
     "url": "https://www.bleepingcomputer.com/news/security/7-tips-for-complying-with-cjis-password-and-mfa-requirements/",
     "sent_at": "2026-11-16T22:31:02.960500+00:00"
   },
@@ -1238,5 +1198,45 @@
   {
     "url": "https://www.security-next.com/194234",
     "sent_at": "2026-12-15T22:30:51.796795+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/020343",
+    "sent_at": "2026-12-16T22:30:52.847574+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015702",
+    "sent_at": "2026-12-16T22:30:52.847574+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015201",
+    "sent_at": "2026-12-16T22:30:52.847574+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+    "sent_at": "2026-12-16T22:30:52.847574+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "sent_at": "2026-12-16T22:30:52.847574+00:00"
+  },
+  {
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#21",
+    "sent_at": "2026-12-16T22:30:52.847574+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+    "sent_at": "2026-12-16T22:30:52.847574+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+    "sent_at": "2026-12-16T22:30:52.847574+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043",
+    "sent_at": "2026-12-16T22:30:52.847574+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+    "sent_at": "2026-12-16T22:30:52.847574+00:00"
   }
 ]
