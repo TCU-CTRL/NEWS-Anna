@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://www.bleepingcomputer.com/news/security/7-tips-for-complying-with-cjis-password-and-mfa-requirements/",
-    "sent_at": "2026-11-16T22:31:02.960500+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192395",
-    "sent_at": "2026-11-16T22:31:02.960500+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/australian-retail-giant-coles-investigates-cybersecurity-incident/",
-    "sent_at": "2026-11-16T22:31:02.960500+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/at/2026/at260032.html",
-    "sent_at": "2026-11-16T22:31:02.960500+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192877",
-    "sent_at": "2026-11-16T22:31:02.960500+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192887",
-    "sent_at": "2026-11-16T22:31:02.960500+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192892",
-    "sent_at": "2026-11-16T22:31:02.960500+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html",
-    "sent_at": "2026-11-16T22:31:02.960500+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html",
-    "sent_at": "2026-11-16T22:31:02.960500+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/google-project-zero-cuts-bug-disclosure-deadline-to-30-days-amid-ai-threats/",
-    "sent_at": "2026-11-16T22:31:02.960500+00:00"
-  },
-  {
     "url": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
     "sent_at": "2026-11-17T22:31:02.741933+00:00"
   },
@@ -1238,5 +1198,45 @@
   {
     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
     "sent_at": "2026-12-16T22:30:52.847574+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "sent_at": "2026-12-17T22:30:57.795756+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194345",
+    "sent_at": "2026-12-17T22:30:57.795756+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "sent_at": "2026-12-17T22:30:57.795756+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "sent_at": "2026-12-17T22:30:57.795756+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+    "sent_at": "2026-12-17T22:30:57.795756+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "sent_at": "2026-12-17T22:30:57.795756+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194253",
+    "sent_at": "2026-12-17T22:30:57.795756+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194289",
+    "sent_at": "2026-12-17T22:30:57.795756+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+    "sent_at": "2026-12-17T22:30:57.795756+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "sent_at": "2026-12-17T22:30:57.795756+00:00"
   }
 ]

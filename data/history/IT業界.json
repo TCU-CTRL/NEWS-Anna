@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://www.itmedia.co.jp/news/article/2611/16/2000003244/",
-    "sent_at": "2026-11-16T22:30:54.652357+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/16/2000003208/",
-    "sent_at": "2026-11-16T22:30:54.652357+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/business/articles/2611/16/news029.html",
-    "sent_at": "2026-11-16T22:30:54.652357+00:00"
-  },
-  {
-    "url": "https://news.ycombinator.com/item?id=50522776",
-    "sent_at": "2026-11-16T22:30:54.652357+00:00"
-  },
-  {
-    "url": "https://openai.com/index/strengthening-online-child-safety/",
-    "sent_at": "2026-11-16T22:30:54.652357+00:00"
-  },
-  {
-    "url": "https://zenn.dev/linkedge/articles/claude-code-instead-of-reading-code",
-    "sent_at": "2026-11-16T22:30:54.652357+00:00"
-  },
-  {
-    "url": "https://zenn.dev/sonicmoov/articles/afbc7281c59cb8",
-    "sent_at": "2026-11-16T22:30:54.652357+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/business/articles/2611/16/news031.html",
-    "sent_at": "2026-11-16T22:30:54.652357+00:00"
-  },
-  {
-    "url": "https://qiita.com/kotowazaman/items/9ee7c475a475e7527b0e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-16T22:30:54.652357+00:00"
-  },
-  {
-    "url": "https://qiita.com/inoyu-qiita/items/f2e2d1006407a4d5f28e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-16T22:30:54.652357+00:00"
-  },
-  {
     "url": "https://starsling.dev",
     "sent_at": "2026-11-17T22:30:54.256232+00:00"
   },
@@ -1238,5 +1198,45 @@
   {
     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
     "sent_at": "2026-12-16T22:30:45.633107+00:00"
+  },
+  {
+    "url": "https://openii.gs/",
+    "sent_at": "2026-12-17T22:30:51.053321+00:00"
+  },
+  {
+    "url": "https://whiteboard.build/",
+    "sent_at": "2026-12-17T22:30:51.053321+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
+    "sent_at": "2026-12-17T22:30:51.053321+00:00"
+  },
+  {
+    "url": "https://qiita.com/m-ieiri/items/07cbd20a082c2ec1cbf9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-12-17T22:30:51.053321+00:00"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50936177",
+    "sent_at": "2026-12-17T22:30:51.053321+00:00"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50933107",
+    "sent_at": "2026-12-17T22:30:51.053321+00:00"
+  },
+  {
+    "url": "https://zenn.dev/moshjp/articles/b6963d76f3b190",
+    "sent_at": "2026-12-17T22:30:51.053321+00:00"
+  },
+  {
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "sent_at": "2026-12-17T22:30:51.053321+00:00"
+  },
+  {
+    "url": "https://qiita.com/YuzukiShinohara/items/2e1a2c30492f00371622?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-12-17T22:30:51.053321+00:00"
+  },
+  {
+    "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
+    "sent_at": "2026-12-17T22:30:51.053321+00:00"
   }
 ]
