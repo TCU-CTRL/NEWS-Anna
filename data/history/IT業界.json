@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://starsling.dev",
-    "sent_at": "2026-11-17T22:30:54.256232+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/17/2000003241/",
-    "sent_at": "2026-11-17T22:30:54.256232+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/17/2000003254/",
-    "sent_at": "2026-11-17T22:30:54.256232+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/17/news021.html",
-    "sent_at": "2026-11-17T22:30:54.256232+00:00"
-  },
-  {
-    "url": "https://zenn.dev/port_inc/articles/ff974c7456f4db",
-    "sent_at": "2026-11-17T22:30:54.256232+00:00"
-  },
-  {
-    "url": "https://zenn.dev/gemcook/articles/claude-code-otel-cloudflare",
-    "sent_at": "2026-11-17T22:30:54.256232+00:00"
-  },
-  {
-    "url": "https://qiita.com/nuco_d/items/b279477cbcdbe5921abd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-17T22:30:54.256232+00:00"
-  },
-  {
-    "url": "https://qiita.com/suwa_nobu/items/faf0d787a602cc5ec74c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-17T22:30:54.256232+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/mobile/articles/2611/17/news011.html",
-    "sent_at": "2026-11-17T22:30:54.256232+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/17/2000003248/",
-    "sent_at": "2026-11-17T22:30:54.256232+00:00"
-  },
-  {
     "url": "https://news.ycombinator.com/item?id=50549188",
     "sent_at": "2026-11-18T22:30:55.137031+00:00"
   },
@@ -1238,5 +1198,45 @@
   {
     "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
     "sent_at": "2026-12-17T22:30:51.053321+00:00"
+  },
+  {
+    "url": "https://qiita.com/ryunosukefujie/items/51f4e798facae607d3b2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-12-18T22:30:49.357629+00:00"
+  },
+  {
+    "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
+    "sent_at": "2026-12-18T22:30:49.357629+00:00"
+  },
+  {
+    "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+    "sent_at": "2026-12-18T22:30:49.357629+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004195/",
+    "sent_at": "2026-12-18T22:30:49.357629+00:00"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "sent_at": "2026-12-18T22:30:49.357629+00:00"
+  },
+  {
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "sent_at": "2026-12-18T22:30:49.357629+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news092.html",
+    "sent_at": "2026-12-18T22:30:49.357629+00:00"
+  },
+  {
+    "url": "https://github.com/emberian/swarmholler",
+    "sent_at": "2026-12-18T22:30:49.357629+00:00"
+  },
+  {
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-prime-day-2026-by-the-numbers-claude-haiku-5-5-amazon-nova-2-5-sonic-and-more-october-13-2026/",
+    "sent_at": "2026-12-18T22:30:49.357629+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news100.html",
+    "sent_at": "2026-12-18T22:30:49.357629+00:00"
   }
 ]

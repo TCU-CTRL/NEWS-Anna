@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
-    "sent_at": "2026-11-17T22:31:02.741933+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
-    "sent_at": "2026-11-17T22:31:02.741933+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/18/010752",
-    "sent_at": "2026-11-17T22:31:02.741933+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/",
-    "sent_at": "2026-11-17T22:31:02.741933+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/researchers-claim-two-rce-exploits-that.html",
-    "sent_at": "2026-11-17T22:31:02.741933+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html",
-    "sent_at": "2026-11-17T22:31:02.741933+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html",
-    "sent_at": "2026-11-17T22:31:02.741933+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/17/192656",
-    "sent_at": "2026-11-17T22:31:02.741933+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192903",
-    "sent_at": "2026-11-17T22:31:02.741933+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192966",
-    "sent_at": "2026-11-17T22:31:02.741933+00:00"
-  },
-  {
     "url": "https://piyolog.hatenadiary.jp/entry/2026/11/19/001205",
     "sent_at": "2026-11-18T22:31:01.606445+00:00"
   },
@@ -1238,5 +1198,45 @@
   {
     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
     "sent_at": "2026-12-17T22:30:57.795756+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
+    "sent_at": "2026-12-18T22:30:56.658002+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "sent_at": "2026-12-18T22:30:56.658002+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "sent_at": "2026-12-18T22:30:56.658002+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "sent_at": "2026-12-18T22:30:56.658002+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194426",
+    "sent_at": "2026-12-18T22:30:56.658002+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "sent_at": "2026-12-18T22:30:56.658002+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "sent_at": "2026-12-18T22:30:56.658002+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "sent_at": "2026-12-18T22:30:56.658002+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "sent_at": "2026-12-18T22:30:56.658002+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "sent_at": "2026-12-18T22:30:56.658002+00:00"
   }
 ]
