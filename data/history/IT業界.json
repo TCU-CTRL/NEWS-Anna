@@ -1,85 +1,5 @@
 [
   {
-    "url": "https://news.ycombinator.com/item?id=50549188",
-    "sent_at": "2026-11-18T22:30:55.137031+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/business/articles/2611/18/news020.html",
-    "sent_at": "2026-11-18T22:30:55.137031+00:00"
-  },
-  {
-    "url": "https://news.ycombinator.com/item?id=50548660",
-    "sent_at": "2026-11-18T22:30:55.137031+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/business/articles/2611/18/news086.html",
-    "sent_at": "2026-11-18T22:30:55.137031+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/18/news022.html",
-    "sent_at": "2026-11-18T22:30:55.137031+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/17/news069.html",
-    "sent_at": "2026-11-18T22:30:55.137031+00:00"
-  },
-  {
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-    "sent_at": "2026-11-18T22:30:55.137031+00:00"
-  },
-  {
-    "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
-    "sent_at": "2026-11-18T22:30:55.137031+00:00"
-  },
-  {
-    "url": "https://qiita.com/mmsbox/items/12e2b7e06468e1c0a98f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-18T22:30:55.137031+00:00"
-  },
-  {
-    "url": "https://qiita.com/Masato_Iwasaki/items/db76e7388cece3cff66e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-18T22:30:55.137031+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/19/2000003321/",
-    "sent_at": "2026-11-19T22:30:56.695536+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/19/2000003310/",
-    "sent_at": "2026-11-19T22:30:56.695536+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/19/2000003309/",
-    "sent_at": "2026-11-19T22:30:56.695536+00:00"
-  },
-  {
-    "url": "https://github.com/onlook-dev/onlook/",
-    "sent_at": "2026-11-19T22:30:56.695536+00:00"
-  },
-  {
-    "url": "https://qiita.com/yamamoto_a_genee/items/76562c5c80032ad9e962?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-19T22:30:56.695536+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/pcuser/articles/2611/19/news047.html",
-    "sent_at": "2026-11-19T22:30:56.695536+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/business/articles/2611/19/news043.html",
-    "sent_at": "2026-11-19T22:30:56.695536+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/19/2000003319/",
-    "sent_at": "2026-11-19T22:30:56.695536+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/19/2000003314/",
-    "sent_at": "2026-11-19T22:30:56.695536+00:00"
-  },
-  {
-    "url": "https://qiita.com/N-Kyo/items/80ac96fd59b08b1a879a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-19T22:30:56.695536+00:00"
-  },
-  {
     "url": "https://qiita.com/ditchcrimson/items/0b312db230db8d0bb566?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "sent_at": "2026-11-20T22:30:52.009805+00:00"
   },
@@ -1238,5 +1158,45 @@
   {
     "url": "https://www.itmedia.co.jp/mobile/articles/2612/18/news100.html",
     "sent_at": "2026-12-18T22:30:49.357629+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+    "sent_at": "2026-12-19T22:31:28.242277+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+    "sent_at": "2026-12-19T22:31:28.242277+00:00"
+  },
+  {
+    "url": "https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d",
+    "sent_at": "2026-12-19T22:31:28.242277+00:00"
+  },
+  {
+    "url": "https://zenn.dev/port_inc/articles/322c17e0690a14",
+    "sent_at": "2026-12-19T22:31:28.242277+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/mobile/articles/2612/20/news001.html",
+    "sent_at": "2026-12-19T22:31:28.242277+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/20/news004.html",
+    "sent_at": "2026-12-19T22:31:28.242277+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+    "sent_at": "2026-12-19T22:31:28.242277+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+    "sent_at": "2026-12-19T22:31:28.242277+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/19/news002.html",
+    "sent_at": "2026-12-19T22:31:28.242277+00:00"
+  },
+  {
+    "url": "https://zenn.dev/micchiebear/articles/58f75b779194bb",
+    "sent_at": "2026-12-19T22:31:28.242277+00:00"
   }
 ]

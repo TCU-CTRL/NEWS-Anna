@@ -1,85 +1,5 @@
 [
   {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/19/001205",
-    "sent_at": "2026-11-18T22:31:01.606445+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/19/065715",
-    "sent_at": "2026-11-18T22:31:01.606445+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html",
-    "sent_at": "2026-11-18T22:31:01.606445+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html",
-    "sent_at": "2026-11-18T22:31:01.606445+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/hackers-exploiting-critical-puppet-rce.html",
-    "sent_at": "2026-11-18T22:31:01.606445+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html",
-    "sent_at": "2026-11-18T22:31:01.606445+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/",
-    "sent_at": "2026-11-18T22:31:01.606445+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/newsflash/2026111801.html",
-    "sent_at": "2026-11-18T22:31:01.606445+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/",
-    "sent_at": "2026-11-18T22:31:01.606445+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193016",
-    "sent_at": "2026-11-18T22:31:01.606445+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/20/003148",
-    "sent_at": "2026-11-19T22:31:04.402381+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/19/141704",
-    "sent_at": "2026-11-19T22:31:04.402381+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/19/183634",
-    "sent_at": "2026-11-19T22:31:04.402381+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaw-warns-exploits-may-surface-quickly/",
-    "sent_at": "2026-11-19T22:31:04.402381+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193114",
-    "sent_at": "2026-11-19T22:31:04.402381+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193073",
-    "sent_at": "2026-11-19T22:31:04.402381+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html",
-    "sent_at": "2026-11-19T22:31:04.402381+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/",
-    "sent_at": "2026-11-19T22:31:04.402381+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193112",
-    "sent_at": "2026-11-19T22:31:04.402381+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193077",
-    "sent_at": "2026-11-19T22:31:04.402381+00:00"
-  },
-  {
     "url": "https://piyolog.hatenadiary.jp/entry/2026/11/20/224814",
     "sent_at": "2026-11-20T22:30:59.095055+00:00"
   },
@@ -1238,5 +1158,45 @@
   {
     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
     "sent_at": "2026-12-18T22:30:56.658002+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "sent_at": "2026-12-19T22:31:34.230068+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194396",
+    "sent_at": "2026-12-19T22:31:34.230068+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194409",
+    "sent_at": "2026-12-19T22:31:34.230068+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194391",
+    "sent_at": "2026-12-19T22:31:34.230068+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "sent_at": "2026-12-19T22:31:34.230068+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+    "sent_at": "2026-12-19T22:31:34.230068+00:00"
+  },
+  {
+    "url": "https://www.jpcert.or.jp/newsflash/2026121801.html",
+    "sent_at": "2026-12-19T22:31:34.230068+00:00"
+  },
+  {
+    "url": "https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html",
+    "sent_at": "2026-12-19T22:31:34.230068+00:00"
+  },
+  {
+    "url": "https://www.jpcert.or.jp/at/2026/at260041.html",
+    "sent_at": "2026-12-19T22:31:34.230068+00:00"
+  },
+  {
+    "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
+    "sent_at": "2026-12-19T22:31:34.230068+00:00"
   }
 ]
