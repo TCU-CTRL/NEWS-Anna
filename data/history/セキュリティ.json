@@ -1198,5 +1198,45 @@
   {
     "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
     "sent_at": "2026-12-20T22:31:00.064734+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "sent_at": "2026-12-21T22:31:04.280043+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+    "sent_at": "2026-12-21T22:31:04.280043+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194474",
+    "sent_at": "2026-12-21T22:31:04.280043+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+    "sent_at": "2026-12-21T22:31:04.280043+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194376",
+    "sent_at": "2026-12-21T22:31:04.280043+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194495",
+    "sent_at": "2026-12-21T22:31:04.280043+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+    "sent_at": "2026-12-21T22:31:04.280043+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+    "sent_at": "2026-12-21T22:31:04.280043+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+    "sent_at": "2026-12-21T22:31:04.280043+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "sent_at": "2026-12-21T22:31:04.280043+00:00"
   }
 ]
