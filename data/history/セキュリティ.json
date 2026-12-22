@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-    "sent_at": "2026-11-21T22:31:22.840942+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-    "sent_at": "2026-11-21T22:31:22.840942+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
-    "sent_at": "2026-11-21T22:31:22.840942+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-    "sent_at": "2026-11-21T22:31:22.840942+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/20/130214",
-    "sent_at": "2026-11-21T22:31:22.840942+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193143",
-    "sent_at": "2026-11-21T22:31:22.840942+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
-    "sent_at": "2026-11-21T22:31:22.840942+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/",
-    "sent_at": "2026-11-21T22:31:22.840942+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/17/030254",
-    "sent_at": "2026-11-21T22:31:22.840942+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/newsflash/2026111902.html",
-    "sent_at": "2026-11-21T22:31:22.840942+00:00"
-  },
-  {
     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
     "sent_at": "2026-11-22T22:30:59.469026+00:00"
   },
@@ -1238,5 +1198,45 @@
   {
     "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
     "sent_at": "2026-12-21T22:31:04.280043+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/152809",
+    "sent_at": "2026-12-22T22:30:59.001704+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215112",
+    "sent_at": "2026-12-22T22:30:59.001704+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "sent_at": "2026-12-22T22:30:59.001704+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/182340",
+    "sent_at": "2026-12-22T22:30:59.001704+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "sent_at": "2026-12-22T22:30:59.001704+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194562",
+    "sent_at": "2026-12-22T22:30:59.001704+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/21/160920",
+    "sent_at": "2026-12-22T22:30:59.001704+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194507",
+    "sent_at": "2026-12-22T22:30:59.001704+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "sent_at": "2026-12-22T22:30:59.001704+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+    "sent_at": "2026-12-22T22:30:59.001704+00:00"
   }
 ]

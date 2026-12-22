@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://qiita.com/kotohibi/items/890c1c1289e76fb5e977?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-21T22:31:16.873782+00:00"
-  },
-  {
-    "url": "https://qiita.com/compalog/items/a538b606b3aa1d138108?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-21T22:31:16.873782+00:00"
-  },
-  {
-    "url": "https://zenn.dev/mizchi/articles/mutation-test-quality",
-    "sent_at": "2026-11-21T22:31:16.873782+00:00"
-  },
-  {
-    "url": "https://zenn.dev/andoshin11/articles/ba68b39ef9a8ce",
-    "sent_at": "2026-11-21T22:31:16.873782+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/pcuser/articles/2611/22/news002.html",
-    "sent_at": "2026-11-21T22:31:16.873782+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/21/2000003387/",
-    "sent_at": "2026-11-21T22:31:16.873782+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/21/news003.html",
-    "sent_at": "2026-11-21T22:31:16.873782+00:00"
-  },
-  {
-    "url": "https://tasklet.ai/careers",
-    "sent_at": "2026-11-21T22:31:16.873782+00:00"
-  },
-  {
-    "url": "https://pwn.ai/upload2shell",
-    "sent_at": "2026-11-21T22:31:16.873782+00:00"
-  },
-  {
-    "url": "https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html",
-    "sent_at": "2026-11-21T22:31:16.873782+00:00"
-  },
-  {
     "url": "https://qiita.com/ryosuke_ohori/items/5b4638fab7f9aefbd81a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "sent_at": "2026-11-22T22:30:52.717129+00:00"
   },
@@ -1238,5 +1198,45 @@
   {
     "url": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news002.html",
     "sent_at": "2026-12-21T22:30:57.246124+00:00"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51010557",
+    "sent_at": "2026-12-22T22:30:52.407416+00:00"
+  },
+  {
+    "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
+    "sent_at": "2026-12-22T22:30:52.407416+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news012.html",
+    "sent_at": "2026-12-22T22:30:52.407416+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/23/news023.html",
+    "sent_at": "2026-12-22T22:30:52.407416+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/23/news017.html",
+    "sent_at": "2026-12-22T22:30:52.407416+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004279/",
+    "sent_at": "2026-12-22T22:30:52.407416+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+    "sent_at": "2026-12-22T22:30:52.407416+00:00"
+  },
+  {
+    "url": "https://qiita.com/KyoyaNishida/items/2456b6a79bdca11a61b1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-12-22T22:30:52.407416+00:00"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "sent_at": "2026-12-22T22:30:52.407416+00:00"
+  },
+  {
+    "url": "https://zenn.dev/sdb_blog/articles/ai-politeness-persona",
+    "sent_at": "2026-12-22T22:30:52.407416+00:00"
   }
 ]
