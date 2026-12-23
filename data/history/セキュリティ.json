@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
-    "sent_at": "2026-11-22T22:30:59.469026+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-    "sent_at": "2026-11-22T22:30:59.469026+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
-    "sent_at": "2026-11-22T22:30:59.469026+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-    "sent_at": "2026-11-22T22:30:59.469026+00:00"
-  },
-  {
-    "url": "https://jvn.jp/jp/JVN29068051/",
-    "sent_at": "2026-11-22T22:30:59.469026+00:00"
-  },
-  {
-    "url": "https://jvn.jp/vu/JVNVU99608534/",
-    "sent_at": "2026-11-22T22:30:59.469026+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193031",
-    "sent_at": "2026-11-22T22:30:59.469026+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/192996",
-    "sent_at": "2026-11-22T22:30:59.469026+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261118.html#22",
-    "sent_at": "2026-11-22T22:30:59.469026+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193154",
-    "sent_at": "2026-11-22T22:30:59.469026+00:00"
-  },
-  {
     "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
     "sent_at": "2026-11-23T22:31:46.122630+00:00"
   },
@@ -1238,5 +1198,45 @@
   {
     "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
     "sent_at": "2026-12-22T22:30:59.001704+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/23/103620",
+    "sent_at": "2026-12-23T22:30:56.360035+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+    "sent_at": "2026-12-23T22:30:56.360035+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+    "sent_at": "2026-12-23T22:30:56.360035+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+    "sent_at": "2026-12-23T22:30:56.360035+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+    "sent_at": "2026-12-23T22:30:56.360035+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "sent_at": "2026-12-23T22:30:56.360035+00:00"
+  },
+  {
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#13",
+    "sent_at": "2026-12-23T22:30:56.360035+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194593",
+    "sent_at": "2026-12-23T22:30:56.360035+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194582",
+    "sent_at": "2026-12-23T22:30:56.360035+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194605",
+    "sent_at": "2026-12-23T22:30:56.360035+00:00"
   }
 ]

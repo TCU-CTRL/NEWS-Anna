@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://qiita.com/ryosuke_ohori/items/5b4638fab7f9aefbd81a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-22T22:30:52.717129+00:00"
-  },
-  {
-    "url": "https://qiita.com/figueiredoluiz/items/c33336da7d1bb7b1dc88?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-22T22:30:52.717129+00:00"
-  },
-  {
-    "url": "https://qiita.com/figueiredoluiz/items/d54695be04d1e533b05b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-22T22:30:52.717129+00:00"
-  },
-  {
-    "url": "https://qiita.com/ryosuke_ohori/items/532719a37f9a1965b1c8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-22T22:30:52.717129+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/mobile/articles/2611/22/news005.html",
-    "sent_at": "2026-11-22T22:30:52.717129+00:00"
-  },
-  {
-    "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-    "sent_at": "2026-11-22T22:30:52.717129+00:00"
-  },
-  {
-    "url": "https://openai.com/index/perplexity-and-intelligence/",
-    "sent_at": "2026-11-22T22:30:52.717129+00:00"
-  },
-  {
-    "url": "https://qiita.com/yamac_tech/items/2f1d598288990c381f2d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-22T22:30:52.717129+00:00"
-  },
-  {
-    "url": "https://qiita.com/somasun_aws/items/6d10711b34636a4a2f30?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-22T22:30:52.717129+00:00"
-  },
-  {
-    "url": "https://zenn.dev/kg_motors_mibot/articles/orca-bot-intro",
-    "sent_at": "2026-11-22T22:30:52.717129+00:00"
-  },
-  {
     "url": "https://www.itmedia.co.jp/news/article/2611/23/2000003394/",
     "sent_at": "2026-11-23T22:31:39.362927+00:00"
   },
@@ -1238,5 +1198,45 @@
   {
     "url": "https://zenn.dev/sdb_blog/articles/ai-politeness-persona",
     "sent_at": "2026-12-22T22:30:52.407416+00:00"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51027707",
+    "sent_at": "2026-12-23T22:30:50.025081+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news016.html",
+    "sent_at": "2026-12-23T22:30:50.025081+00:00"
+  },
+  {
+    "url": "https://qiita.com/ta-ito0611/items/16e9df0af3c04e80c1e9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-12-23T22:30:50.025081+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news075.html",
+    "sent_at": "2026-12-23T22:30:50.025081+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news028.html",
+    "sent_at": "2026-12-23T22:30:50.025081+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/24/news004.html",
+    "sent_at": "2026-12-23T22:30:50.025081+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
+    "sent_at": "2026-12-23T22:30:50.025081+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news039.html",
+    "sent_at": "2026-12-23T22:30:50.025081+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/24/news021.html",
+    "sent_at": "2026-12-23T22:30:50.025081+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+    "sent_at": "2026-12-23T22:30:50.025081+00:00"
   }
 ]
