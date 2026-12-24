@@ -1,85 +1,5 @@
 [
   {
-    "url": "https://www.itmedia.co.jp/news/article/2611/23/2000003394/",
-    "sent_at": "2026-11-23T22:31:39.362927+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/pcuser/articles/2611/23/news009.html",
-    "sent_at": "2026-11-23T22:31:39.362927+00:00"
-  },
-  {
-    "url": "https://qiita.com/blogjiraiya377/items/c320bb728b6733f153dd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-23T22:31:39.362927+00:00"
-  },
-  {
-    "url": "https://zenn.dev/kinuuu/articles/ai-coding-criteria-evidence-explanation",
-    "sent_at": "2026-11-23T22:31:39.362927+00:00"
-  },
-  {
-    "url": "https://zenn.dev/canly/articles/ca6875cd79539f",
-    "sent_at": "2026-11-23T22:31:39.362927+00:00"
-  },
-  {
-    "url": "https://github.com/zed-industries/gpui",
-    "sent_at": "2026-11-23T22:31:39.362927+00:00"
-  },
-  {
-    "url": "https://www.greptile.com/blog/trex-computer-use",
-    "sent_at": "2026-11-23T22:31:39.362927+00:00"
-  },
-  {
-    "url": "https://blog.kagi.com/kagi-mail-public-beta",
-    "sent_at": "2026-11-23T22:31:39.362927+00:00"
-  },
-  {
-    "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
-    "sent_at": "2026-11-23T22:31:39.362927+00:00"
-  },
-  {
-    "url": "https://z.ai/blog/glm-5.4",
-    "sent_at": "2026-11-23T22:31:39.362927+00:00"
-  },
-  {
-    "url": "https://github.com/hatchet-dev/brickie",
-    "sent_at": "2026-11-24T22:30:47.864721+00:00"
-  },
-  {
-    "url": "https://zenn.dev/canly/articles/40e773759da8f8",
-    "sent_at": "2026-11-24T22:30:47.864721+00:00"
-  },
-  {
-    "url": "https://news.ycombinator.com/item?id=50634426",
-    "sent_at": "2026-11-24T22:30:47.864721+00:00"
-  },
-  {
-    "url": "https://masondata.ai/",
-    "sent_at": "2026-11-24T22:30:47.864721+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/business/articles/2611/24/news035.html",
-    "sent_at": "2026-11-24T22:30:47.864721+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/pcuser/articles/2611/24/news065.html",
-    "sent_at": "2026-11-24T22:30:47.864721+00:00"
-  },
-  {
-    "url": "https://qiita.com/kai_kou/items/2925b5388cc7724d50c9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-24T22:30:47.864721+00:00"
-  },
-  {
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-    "sent_at": "2026-11-24T22:30:47.864721+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/24/news014.html",
-    "sent_at": "2026-11-24T22:30:47.864721+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/24/news022.html",
-    "sent_at": "2026-11-24T22:30:47.864721+00:00"
-  },
-  {
     "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003421/",
     "sent_at": "2026-11-25T22:30:47.076474+00:00"
   },
@@ -1238,5 +1158,45 @@
   {
     "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
     "sent_at": "2026-12-23T22:30:50.025081+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news038.html",
+    "sent_at": "2026-12-24T22:30:53.812287+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004376/",
+    "sent_at": "2026-12-24T22:30:53.812287+00:00"
+  },
+  {
+    "url": "https://github.com/openai/codex/issues/70477",
+    "sent_at": "2026-12-24T22:30:53.812287+00:00"
+  },
+  {
+    "url": "https://wikimile.com/",
+    "sent_at": "2026-12-24T22:30:53.812287+00:00"
+  },
+  {
+    "url": "https://qiita.com/Kuroyanagi96/items/010a5d7afcba97bd522e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-12-24T22:30:53.812287+00:00"
+  },
+  {
+    "url": "https://qiita.com/hotaru_sinrei/items/aac8be1421a1a7bbfdf8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-12-24T22:30:53.812287+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
+    "sent_at": "2026-12-24T22:30:53.812287+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/25/news055.html",
+    "sent_at": "2026-12-24T22:30:53.812287+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/25/news064.html",
+    "sent_at": "2026-12-24T22:30:53.812287+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/mobile/articles/2612/24/news092.html",
+    "sent_at": "2026-12-24T22:30:53.812287+00:00"
   }
 ]

@@ -1,85 +1,5 @@
 [
   {
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-    "sent_at": "2026-11-23T22:31:46.122630+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
-    "sent_at": "2026-11-23T22:31:46.122630+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
-    "sent_at": "2026-11-23T22:31:46.122630+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-    "sent_at": "2026-11-23T22:31:46.122630+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-    "sent_at": "2026-11-23T22:31:46.122630+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
-    "sent_at": "2026-11-23T22:31:46.122630+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html",
-    "sent_at": "2026-11-23T22:31:46.122630+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-printing-issues-after-kb5132043-windows-hotpatch/",
-    "sent_at": "2026-11-23T22:31:46.122630+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/",
-    "sent_at": "2026-11-23T22:31:46.122630+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/",
-    "sent_at": "2026-11-23T22:31:46.122630+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/24/214547",
-    "sent_at": "2026-11-24T22:30:55.705667+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-    "sent_at": "2026-11-24T22:30:55.705667+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-    "sent_at": "2026-11-24T22:30:55.705667+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/",
-    "sent_at": "2026-11-24T22:30:55.705667+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-    "sent_at": "2026-11-24T22:30:55.705667+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193218",
-    "sent_at": "2026-11-24T22:30:55.705667+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-    "sent_at": "2026-11-24T22:30:55.705667+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193248",
-    "sent_at": "2026-11-24T22:30:55.705667+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
-    "sent_at": "2026-11-24T22:30:55.705667+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html",
-    "sent_at": "2026-11-24T22:30:55.705667+00:00"
-  },
-  {
     "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
     "sent_at": "2026-11-25T22:30:53.249018+00:00"
   },
@@ -1238,5 +1158,45 @@
   {
     "url": "https://www.security-next.com/194605",
     "sent_at": "2026-12-23T22:30:56.360035+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/24/074222",
+    "sent_at": "2026-12-24T22:31:01.200685+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "sent_at": "2026-12-24T22:31:01.200685+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "sent_at": "2026-12-24T22:31:01.200685+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "sent_at": "2026-12-24T22:31:01.200685+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194667",
+    "sent_at": "2026-12-24T22:31:01.200685+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "sent_at": "2026-12-24T22:31:01.200685+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "sent_at": "2026-12-24T22:31:01.200685+00:00"
+  },
+  {
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#22",
+    "sent_at": "2026-12-24T22:31:01.200685+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "sent_at": "2026-12-24T22:31:01.200685+00:00"
+  },
+  {
+    "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+    "sent_at": "2026-12-24T22:31:01.200685+00:00"
   }
 ]
