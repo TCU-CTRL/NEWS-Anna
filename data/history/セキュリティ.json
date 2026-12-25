@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-    "sent_at": "2026-11-25T22:30:53.249018+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-    "sent_at": "2026-11-25T22:30:53.249018+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/25/120114",
-    "sent_at": "2026-11-25T22:30:53.249018+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-    "sent_at": "2026-11-25T22:30:53.249018+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-    "sent_at": "2026-11-25T22:30:53.249018+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193277",
-    "sent_at": "2026-11-25T22:30:53.249018+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193325",
-    "sent_at": "2026-11-25T22:30:53.249018+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193284",
-    "sent_at": "2026-11-25T22:30:53.249018+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/",
-    "sent_at": "2026-11-25T22:30:53.249018+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-    "sent_at": "2026-11-25T22:30:53.249018+00:00"
-  },
-  {
     "url": "https://piyolog.hatenadiary.jp/entry/2026/11/26/153937",
     "sent_at": "2026-11-26T22:31:19.343886+00:00"
   },
@@ -1198,5 +1158,45 @@
   {
     "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
     "sent_at": "2026-12-24T22:31:01.200685+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
+    "sent_at": "2026-12-25T22:30:57.105021+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/173726",
+    "sent_at": "2026-12-25T22:30:57.105021+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "sent_at": "2026-12-25T22:30:57.105021+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "sent_at": "2026-12-25T22:30:57.105021+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "sent_at": "2026-12-25T22:30:57.105021+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "sent_at": "2026-12-25T22:30:57.105021+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "sent_at": "2026-12-25T22:30:57.105021+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "sent_at": "2026-12-25T22:30:57.105021+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215554",
+    "sent_at": "2026-12-25T22:30:57.105021+00:00"
+  },
+  {
+    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#2",
+    "sent_at": "2026-12-25T22:30:57.105021+00:00"
   }
 ]
