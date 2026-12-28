@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://www.jpcert.or.jp/at/2026/at260033.html",
-    "sent_at": "2026-11-28T22:30:55.111724+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/at/2026/at260034.html",
-    "sent_at": "2026-11-28T22:30:55.111724+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#6",
-    "sent_at": "2026-11-28T22:30:55.111724+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#7",
-    "sent_at": "2026-11-28T22:30:55.111724+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#21",
-    "sent_at": "2026-11-28T22:30:55.111724+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#16",
-    "sent_at": "2026-11-28T22:30:55.111724+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/28/110735",
-    "sent_at": "2026-11-28T22:30:55.111724+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-    "sent_at": "2026-11-28T22:30:55.111724+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-    "sent_at": "2026-11-28T22:30:55.111724+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-    "sent_at": "2026-11-28T22:30:55.111724+00:00"
-  },
-  {
     "url": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
     "sent_at": "2026-11-29T22:31:05.360153+00:00"
   },
@@ -1198,5 +1158,45 @@
   {
     "url": "https://www.security-next.com/194660",
     "sent_at": "2026-12-27T22:32:18.686673+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "sent_at": "2026-12-28T22:31:02.829159+00:00"
+  },
+  {
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/28/145622",
+    "sent_at": "2026-12-28T22:31:02.829159+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "sent_at": "2026-12-28T22:31:02.829159+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "sent_at": "2026-12-28T22:31:02.829159+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "sent_at": "2026-12-28T22:31:02.829159+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "sent_at": "2026-12-28T22:31:02.829159+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+    "sent_at": "2026-12-28T22:31:02.829159+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "sent_at": "2026-12-28T22:31:02.829159+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+    "sent_at": "2026-12-28T22:31:02.829159+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "sent_at": "2026-12-28T22:31:02.829159+00:00"
   }
 ]
