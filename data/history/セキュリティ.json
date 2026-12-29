@@ -1198,5 +1198,45 @@
   {
     "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
     "sent_at": "2026-12-28T22:31:02.829159+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "sent_at": "2026-12-29T22:31:02.301073+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "sent_at": "2026-12-29T22:31:02.301073+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+    "sent_at": "2026-12-29T22:31:02.301073+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "sent_at": "2026-12-29T22:31:02.301073+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+    "sent_at": "2026-12-29T22:31:02.301073+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "sent_at": "2026-12-29T22:31:02.301073+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+    "sent_at": "2026-12-29T22:31:02.301073+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "sent_at": "2026-12-29T22:31:02.301073+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "sent_at": "2026-12-29T22:31:02.301073+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "sent_at": "2026-12-29T22:31:02.301073+00:00"
   }
 ]
