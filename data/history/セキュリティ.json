@@ -1,85 +1,5 @@
 [
   {
-    "url": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-    "sent_at": "2026-11-29T22:31:05.360153+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html",
-    "sent_at": "2026-11-29T22:31:05.360153+00:00"
-  },
-  {
-    "url": "https://www.jpcert.or.jp/newsflash/2026111901.html",
-    "sent_at": "2026-11-29T22:31:05.360153+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-    "sent_at": "2026-11-29T22:31:05.360153+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
-    "sent_at": "2026-11-29T22:31:05.360153+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-    "sent_at": "2026-11-29T22:31:05.360153+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/21/002438",
-    "sent_at": "2026-11-29T22:31:05.360153+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/12/151939",
-    "sent_at": "2026-11-29T22:31:05.360153+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/11/11/094815",
-    "sent_at": "2026-11-29T22:31:05.360153+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193422",
-    "sent_at": "2026-11-29T22:31:05.360153+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-    "sent_at": "2026-11-30T22:30:57.563754+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193514",
-    "sent_at": "2026-11-30T22:30:57.563754+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-    "sent_at": "2026-11-30T22:30:57.563754+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-    "sent_at": "2026-11-30T22:30:57.563754+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-    "sent_at": "2026-11-30T22:30:57.563754+00:00"
-  },
-  {
-    "url": "https://www.security-next.com/193520",
-    "sent_at": "2026-11-30T22:30:57.563754+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-    "sent_at": "2026-11-30T22:30:57.563754+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-    "sent_at": "2026-11-30T22:30:57.563754+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-    "sent_at": "2026-11-30T22:30:57.563754+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-    "sent_at": "2026-11-30T22:30:57.563754+00:00"
-  },
-  {
     "url": "https://piyolog.hatenadiary.jp/entry/2026/12/01/110744",
     "sent_at": "2026-12-01T22:31:08.379192+00:00"
   },
@@ -1238,5 +1158,45 @@
   {
     "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
     "sent_at": "2026-12-29T22:31:02.301073+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "sent_at": "2026-12-30T23:37:46.180746+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "sent_at": "2026-12-30T23:37:46.180746+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "sent_at": "2026-12-30T23:37:46.180746+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "sent_at": "2026-12-30T23:37:46.180746+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "sent_at": "2026-12-30T23:37:46.180746+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "sent_at": "2026-12-30T23:37:46.180746+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "sent_at": "2026-12-30T23:37:46.180746+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "sent_at": "2026-12-30T23:37:46.180746+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194827",
+    "sent_at": "2026-12-30T23:37:46.180746+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "sent_at": "2026-12-30T23:37:46.180746+00:00"
   }
 ]

@@ -1,85 +1,5 @@
 [
   {
-    "url": "https://qiita.com/k2_naka/items/7ae283ff0157c35aee60?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-29T22:30:58.934727+00:00"
-  },
-  {
-    "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-    "sent_at": "2026-11-29T22:30:58.934727+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/mobile/articles/2611/29/news029.html",
-    "sent_at": "2026-11-29T22:30:58.934727+00:00"
-  },
-  {
-    "url": "https://qiita.com/songchong/items/cf50402859f6d83f9024?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-29T22:30:58.934727+00:00"
-  },
-  {
-    "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-    "sent_at": "2026-11-29T22:30:58.934727+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/mobile/articles/2611/29/news067.html",
-    "sent_at": "2026-11-29T22:30:58.934727+00:00"
-  },
-  {
-    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-    "sent_at": "2026-11-29T22:30:58.934727+00:00"
-  },
-  {
-    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-    "sent_at": "2026-11-29T22:30:58.934727+00:00"
-  },
-  {
-    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-    "sent_at": "2026-11-29T22:30:58.934727+00:00"
-  },
-  {
-    "url": "https://danilafe.com/blog/verifiable_language/",
-    "sent_at": "2026-11-29T22:30:58.934727+00:00"
-  },
-  {
-    "url": "https://zenn.dev/toridelaw/articles/4f584b0d7577ba",
-    "sent_at": "2026-11-30T22:30:50.930144+00:00"
-  },
-  {
-    "url": "https://zenn.dev/nextbeat/articles/6c41f470a0bfc5",
-    "sent_at": "2026-11-30T22:30:50.930144+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003559/",
-    "sent_at": "2026-11-30T22:30:50.930144+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news018.html",
-    "sent_at": "2026-11-30T22:30:50.930144+00:00"
-  },
-  {
-    "url": "https://zenn.dev/upgradetech/articles/0b3b52ecd807f1",
-    "sent_at": "2026-11-30T22:30:50.930144+00:00"
-  },
-  {
-    "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-    "sent_at": "2026-11-30T22:30:50.930144+00:00"
-  },
-  {
-    "url": "https://zenn.dev/nexta_/articles/3ed734d642d1a7",
-    "sent_at": "2026-11-30T22:30:50.930144+00:00"
-  },
-  {
-    "url": "https://www.itmedia.co.jp/mobile/articles/2611/30/news079.html",
-    "sent_at": "2026-11-30T22:30:50.930144+00:00"
-  },
-  {
-    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-    "sent_at": "2026-11-30T22:30:50.930144+00:00"
-  },
-  {
-    "url": "https://qiita.com/nuco_d/items/281e0383bf23d851890d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "sent_at": "2026-11-30T22:30:50.930144+00:00"
-  },
-  {
     "url": "https://www.itmedia.co.jp/mobile/articles/2612/01/news070.html",
     "sent_at": "2026-12-01T22:30:52.680606+00:00"
   },
@@ -1238,5 +1158,45 @@
   {
     "url": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news018.html",
     "sent_at": "2026-12-29T22:30:56.288393+00:00"
+  },
+  {
+    "url": "https://zenn.dev/harieshokunin/articles/terraform-destroy-staging-teardown",
+    "sent_at": "2026-12-30T23:37:39.743564+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+    "sent_at": "2026-12-30T23:37:39.743564+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+    "sent_at": "2026-12-30T23:37:39.743564+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/31/news012.html",
+    "sent_at": "2026-12-30T23:37:39.743564+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/31/news007.html",
+    "sent_at": "2026-12-30T23:37:39.743564+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/pcuser/articles/2612/30/news018.html",
+    "sent_at": "2026-12-30T23:37:39.743564+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+    "sent_at": "2026-12-30T23:37:39.743564+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
+    "sent_at": "2026-12-30T23:37:39.743564+00:00"
+  },
+  {
+    "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+    "sent_at": "2026-12-30T23:37:39.743564+00:00"
+  },
+  {
+    "url": "https://qiita.com/kkwork/items/4d4398076e65a12e05e4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "sent_at": "2026-12-30T23:37:39.743564+00:00"
   }
 ]
