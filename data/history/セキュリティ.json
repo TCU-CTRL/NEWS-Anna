@@ -1198,5 +1198,45 @@
   {
     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
     "sent_at": "2026-12-30T23:37:46.180746+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "sent_at": "2026-12-31T22:30:59.197022+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "sent_at": "2026-12-31T22:30:59.197022+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "sent_at": "2026-12-31T22:30:59.197022+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "sent_at": "2026-12-31T22:30:59.197022+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194844",
+    "sent_at": "2026-12-31T22:30:59.197022+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "sent_at": "2026-12-31T22:30:59.197022+00:00"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "sent_at": "2026-12-31T22:30:59.197022+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "sent_at": "2026-12-31T22:30:59.197022+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194822",
+    "sent_at": "2026-12-31T22:30:59.197022+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "sent_at": "2026-12-31T22:30:59.197022+00:00"
   }
 ]
