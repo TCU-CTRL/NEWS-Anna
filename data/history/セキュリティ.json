@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/01/110744",
-    "sent_at": "2026-12-01T22:31:08.379192+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-    "sent_at": "2026-12-01T22:31:08.379192+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-    "sent_at": "2026-12-01T22:31:08.379192+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-    "sent_at": "2026-12-01T22:31:08.379192+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-    "sent_at": "2026-12-01T22:31:08.379192+00:00"
-  },
-  {
-    "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-    "sent_at": "2026-12-01T22:31:08.379192+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/010355",
-    "sent_at": "2026-12-01T22:31:08.379192+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-    "sent_at": "2026-12-01T22:31:08.379192+00:00"
-  },
-  {
-    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/01/141605",
-    "sent_at": "2026-12-01T22:31:08.379192+00:00"
-  },
-  {
-    "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-    "sent_at": "2026-12-01T22:31:08.379192+00:00"
-  },
-  {
     "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/114313",
     "sent_at": "2026-12-02T22:31:11.361979+00:00"
   },
@@ -1238,5 +1198,45 @@
   {
     "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
     "sent_at": "2026-12-31T22:30:59.197022+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "sent_at": "2027-01-01T22:31:07.206580+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "sent_at": "2027-01-01T22:31:07.206580+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "sent_at": "2027-01-01T22:31:07.206580+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "sent_at": "2027-01-01T22:31:07.206580+00:00"
+  },
+  {
+    "url": "https://www.security-next.com/194849",
+    "sent_at": "2027-01-01T22:31:07.206580+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "sent_at": "2027-01-01T22:31:07.206580+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "sent_at": "2027-01-01T22:31:07.206580+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "sent_at": "2027-01-01T22:31:07.206580+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "sent_at": "2027-01-01T22:31:07.206580+00:00"
+  },
+  {
+    "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "sent_at": "2027-01-01T22:31:07.206580+00:00"
   }
 ]
